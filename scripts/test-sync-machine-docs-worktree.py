@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Regression test: machine-doc discovery must ignore a linked-worktree .git file."""
+"""Regression tests for machine-document discovery and reproducible media types."""
 
 from __future__ import annotations
 
 import importlib.util
+from unittest.mock import patch
 import sys
 import tempfile
 from pathlib import Path
@@ -42,6 +43,14 @@ def main() -> int:
         assert ".gitignore" in paths, paths
 
     print("PASS: linked-worktree .git metadata is excluded from machine-doc discovery")
+
+    # Host Linux distributions may classify .sh as text/x-sh or as an
+    # application MIME type. The generated semantic document must be identical.
+    for host_type in ("text/x-sh", "application/x-shellscript", None):
+        with patch.object(module.mimetypes, "guess_type", return_value=(host_type, None)):
+            assert module.media_type_for("scripts/example.sh") == "text/x-sh"
+            assert module.media_type_for("scripts/example.SH") == "text/x-sh"
+    print("PASS: shell-script media type is independent of the host MIME database")
     return 0
 
 

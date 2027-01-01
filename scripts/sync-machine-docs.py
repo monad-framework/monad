@@ -159,6 +159,8 @@ MEDIA_TYPE_BY_SUFFIX = {
     ".md": "text/markdown",
     ".rst": "text/x-rst",
     ".adoc": "text/asciidoc",
+    # Preserve the canonical shell-script media type across host MIME tables.
+    ".sh": "text/x-sh",
     ".jsonl": "application/x-ndjson",
     ".toml": "application/toml",
     ".yaml": "application/yaml",
