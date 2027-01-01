@@ -1,5 +1,5 @@
 {
-  "content": "# WP-MVP-0006 — Local reference resolution\n\n**Status:** Refined — blocked from Ready by WP-MVP-0004/WP-MVP-0005 and ADR-0005  \n**Epic:** EPIC-003  \n**Feature:** F-003-04  \n**Program Increment:** PI-MVP-001  \n**Work Cycle:** WC-MVP-0002  \n**Product Goal:** PG-001\n\n## Objective\n\nResolve local governed identifiers and canonical file references deterministically into provenance-rich typed relation candidates while preserving missing, ambiguous, external, and noncanonical targets explicitly.\n\n## Governing authority\n\n- FR-002, FR-003, FR-004; QR-001, QR-003\n- ADR-0003, ADR-0004\n- DATA-SOURCE-0001\n- TECH-INGEST-0001/0002/0003\n- proposed ADR-0005\n\n## Dependencies\n\nWP-MVP-0004 and WP-MVP-0005 provide parsed reference candidates; WP-MVP-0003 provides stable identity. Full source index must be available before deterministic resolution.\n\n## Acceptance criteria\n\n- [ ] US-018 local governed-ID and canonical file references resolve against the complete source index.\n- [ ] US-019 unresolved, ambiguous, external, and noncanonical references remain explicit; no traversal-order winner is invented.\n- [ ] US-020 resolved references emit typed relation candidates carrying rule and source provenance.\n- [ ] `..`/root-escape references are rejected/diagnosed.\n- [ ] external URLs are never fetched during resolution.\n- [ ] ordering is deterministic under randomized parse/input ordering.\n\n## Out of scope\n\nsemantic graph materialization, network resolution, semantic inference from prose, package-manager/module resolution, native tool execution.\n\n## Validation\n\nGolden/property reference corpus covering valid/missing/duplicate IDs, relative paths, anchors, excluded targets, traversal attempts, external URLs, duplicate filenames, case ambiguity, and randomized input ordering.\n",
+  "content": "# WP-MVP-0006 — Local reference resolution\n\n**Status:** AUTHORIZED\n\n**Epic:** EPIC-003  \n**Feature:** F-003-04  \n**Program Increment:** PI-MVP-001  \n**Work Cycle:** WC-MVP-0002  \n**Product Goal:** PG-001\n\n## Objective\n\nResolve local governed identifiers and canonical file references deterministically into provenance-rich typed relation candidates while preserving missing, ambiguous, external, and noncanonical targets explicitly.\n\n## Governing authority\n\n- FR-002, FR-003, FR-004; QR-001, QR-003\n- ADR-0003, ADR-0004\n- DATA-SOURCE-0001\n- TECH-INGEST-0001/0002/0003\n- ADR-0005 (Accepted)\n\n## Dependencies\n\nWP-MVP-0004 and WP-MVP-0005 provide parsed reference candidates; WP-MVP-0003 provides stable identity. Full source index must be available before deterministic resolution. WP-MVP-0003 through WP-MVP-0005 are CLOSED in the reconciled baseline, and ADR-0005 is Accepted. Resolving the historical prerequisite block does not make this packet Ready, authorize it, or start execution. Adoption/Ready, authorization, and execution start remain separate governed EOS gates. Planning tasks #496–#501 do not authorize implementation.\n\n## Acceptance criteria\n\n- [ ] US-018 local governed-ID and canonical file references resolve against the complete source index.\n- [ ] US-019 unresolved, ambiguous, external, and noncanonical references remain explicit; no traversal-order winner is invented.\n- [ ] US-020 resolved references emit typed relation candidates carrying rule and source provenance.\n- [ ] `..`/root-escape references are rejected/diagnosed.\n- [ ] external URLs are never fetched during resolution.\n- [ ] ordering is deterministic under randomized parse/input ordering.\n\n## Out of scope\n\nsemantic graph materialization, network resolution, semantic inference from prose, package-manager/module resolution, native tool execution.\n\n## Validation\n\nGolden/property reference corpus covering valid/missing/duplicate IDs, relative paths, anchors, excluded targets, traversal attempts, external URLs, duplicate filenames, case ambiguity, and randomized input ordering.\n",
   "document_id": "doc:engineering%2Fwork-packets%2FWP-MVP-0006.md",
   "generation": {
     "deterministic": true,
@@ -20,7 +20,7 @@
   "metadata": {
     "document_type": "engineering-control",
     "normative": true,
-    "summary": "Status: Refined — blocked from Ready by WP-MVP-0004/WP-MVP-0005 and ADR-0005 Epic: EPIC-003 Feature: F-003-04 Program Increment: PI-MVP-001 Work Cycle: WC-MVP-0002 Product Goal: PG-001",
+    "summary": "Status: AUTHORIZED",
     "title": "WP-MVP-0006 — Local reference resolution"
   },
   "relations": [],
@@ -28,21 +28,19 @@
   "schema_version": "1.0.0",
   "sections": [
     {
-      "identifiers": [
-        "ADR-0005"
-      ],
+      "identifiers": [],
       "level": 1,
-      "line_end": 9,
+      "line_end": 10,
       "line_start": 1,
       "section_id": "wp-mvp-0006-local-reference-resolution",
-      "text": "# WP-MVP-0006 — Local reference resolution\n\n**Status:** Refined — blocked from Ready by WP-MVP-0004/WP-MVP-0005 and ADR-0005  \n**Epic:** EPIC-003  \n**Feature:** F-003-04  \n**Program Increment:** PI-MVP-001  \n**Work Cycle:** WC-MVP-0002  \n**Product Goal:** PG-001",
+      "text": "# WP-MVP-0006 — Local reference resolution\n\n**Status:** AUTHORIZED\n\n**Epic:** EPIC-003  \n**Feature:** F-003-04  \n**Program Increment:** PI-MVP-001  \n**Work Cycle:** WC-MVP-0002  \n**Product Goal:** PG-001",
       "title": "WP-MVP-0006 — Local reference resolution"
     },
     {
       "identifiers": [],
       "level": 2,
-      "line_end": 13,
-      "line_start": 10,
+      "line_end": 14,
+      "line_start": 11,
       "section_id": "objective",
       "text": "## Objective\n\nResolve local governed identifiers and canonical file references deterministically into provenance-rich typed relation candidates while preserving missing, ambiguous, external, and noncanonical targets explicitly.",
       "title": "Objective"
@@ -59,26 +57,28 @@
         "QR-003"
       ],
       "level": 2,
-      "line_end": 21,
-      "line_start": 14,
+      "line_end": 22,
+      "line_start": 15,
       "section_id": "governing-authority",
-      "text": "## Governing authority\n\n- FR-002, FR-003, FR-004; QR-001, QR-003\n- ADR-0003, ADR-0004\n- DATA-SOURCE-0001\n- TECH-INGEST-0001/0002/0003\n- proposed ADR-0005",
+      "text": "## Governing authority\n\n- FR-002, FR-003, FR-004; QR-001, QR-003\n- ADR-0003, ADR-0004\n- DATA-SOURCE-0001\n- TECH-INGEST-0001/0002/0003\n- ADR-0005 (Accepted)",
       "title": "Governing authority"
     },
     {
-      "identifiers": [],
+      "identifiers": [
+        "ADR-0005"
+      ],
       "level": 2,
-      "line_end": 25,
-      "line_start": 22,
+      "line_end": 26,
+      "line_start": 23,
       "section_id": "dependencies",
-      "text": "## Dependencies\n\nWP-MVP-0004 and WP-MVP-0005 provide parsed reference candidates; WP-MVP-0003 provides stable identity. Full source index must be available before deterministic resolution.",
+      "text": "## Dependencies\n\nWP-MVP-0004 and WP-MVP-0005 provide parsed reference candidates; WP-MVP-0003 provides stable identity. Full source index must be available before deterministic resolution. WP-MVP-0003 through WP-MVP-0005 are CLOSED in the reconciled baseline, and ADR-0005 is Accepted. Resolving the historical prerequisite block does not make this packet Ready, authorize it, or start execution. Adoption/Ready, authorization, and execution start remain separate governed EOS gates. Planning tasks #496–#501 do not authorize implementation.",
       "title": "Dependencies"
     },
     {
       "identifiers": [],
       "level": 2,
-      "line_end": 34,
-      "line_start": 26,
+      "line_end": 35,
+      "line_start": 27,
       "section_id": "acceptance-criteria",
       "text": "## Acceptance criteria\n\n- [ ] US-018 local governed-ID and canonical file references resolve against the complete source index.\n- [ ] US-019 unresolved, ambiguous, external, and noncanonical references remain explicit; no traversal-order winner is invented.\n- [ ] US-020 resolved references emit typed relation candidates carrying rule and source provenance.\n- [ ] `..`/root-escape references are rejected/diagnosed.\n- [ ] external URLs are never fetched during resolution.\n- [ ] ordering is deterministic under randomized parse/input ordering.",
       "title": "Acceptance criteria"
@@ -86,8 +86,8 @@
     {
       "identifiers": [],
       "level": 2,
-      "line_end": 38,
-      "line_start": 35,
+      "line_end": 39,
+      "line_start": 36,
       "section_id": "out-of-scope",
       "text": "## Out of scope\n\nsemantic graph materialization, network resolution, semantic inference from prose, package-manager/module resolution, native tool execution.",
       "title": "Out of scope"
@@ -95,20 +95,20 @@
     {
       "identifiers": [],
       "level": 2,
-      "line_end": 41,
-      "line_start": 39,
+      "line_end": 42,
+      "line_start": 40,
       "section_id": "validation",
       "text": "## Validation\n\nGolden/property reference corpus covering valid/missing/duplicate IDs, relative paths, anchors, excluded targets, traversal attempts, external URLs, duplicate filenames, case ambiguity, and randomized input ordering.",
       "title": "Validation"
     }
   ],
   "source": {
-    "bytes": 1779,
+    "bytes": 2075,
     "canonical": true,
     "language": "markdown",
-    "lines": 41,
+    "lines": 42,
     "media_type": "text/markdown",
     "path": "engineering/work-packets/WP-MVP-0006.md",
-    "sha256": "ad13fa18783a7cf0e52e92ae11e782e05756c6653cc4b53f5cd4ee16e92ed10f"
+    "sha256": "e56e52671f171615936884eabbe07ed8cfe02793b2ac113099c7861cdae8bc05"
   }
 }
