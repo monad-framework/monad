@@ -1,6 +1,7 @@
 # WP-MVP-0006 — Local reference resolution
 
-**Status:** Refined — blocked from Ready by WP-MVP-0004/WP-MVP-0005 and ADR-0005  
+**Status:** AUTHORIZED
+
 **Epic:** EPIC-003  
 **Feature:** F-003-04  
 **Program Increment:** PI-MVP-001  
@@ -17,11 +18,11 @@ Resolve local governed identifiers and canonical file references deterministical
 - ADR-0003, ADR-0004
 - DATA-SOURCE-0001
 - TECH-INGEST-0001/0002/0003
-- proposed ADR-0005
+- ADR-0005 (Accepted)
 
 ## Dependencies
 
-WP-MVP-0004 and WP-MVP-0005 provide parsed reference candidates; WP-MVP-0003 provides stable identity. Full source index must be available before deterministic resolution.
+WP-MVP-0004 and WP-MVP-0005 provide parsed reference candidates; WP-MVP-0003 provides stable identity. Full source index must be available before deterministic resolution. WP-MVP-0003 through WP-MVP-0005 are CLOSED in the reconciled baseline, and ADR-0005 is Accepted. Resolving the historical prerequisite block does not make this packet Ready, authorize it, or start execution. Adoption/Ready, authorization, and execution start remain separate governed EOS gates. Planning tasks #496–#501 do not authorize implementation.
 
 ## Acceptance criteria
 
