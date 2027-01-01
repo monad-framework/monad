@@ -1,5 +1,5 @@
 {
-  "content": "---\nartifact_id: \"EVID-0564\"\ntitle: \"Verification Evidence EVID-0564\"\ntype: \"verification-evidence\"\nversion: \"1.0.0\"\nstatus: \"VALIDATED\"\nauthority: \"evidence-authoritative\"\ncreated: \"2027-01-01\"\nupdated: \"2027-01-01\"\n---\n\n# EVID-0564 — Verification Evidence\n\n- Target: WP-MVP-0006\n- Execution: EXEC-0011\n- Profile: wp\n- Validator: execution-acceptance\n- Kind: acceptance\n- Result: PASSED\n- Exit code: 0\n- Source fingerprint: `scope-v2:424b10d07e7b4b91c43e20991a2ecd9f7e010a17ab359c844ca53d4603d65f0f`\n- Environment fingerprint: `6b2b77ae2f9214f829f26c208020756f4f91d4cc431035d75e53f65f74476ebe`\n- Machine evidence: `.eos/evidence/EVID-0564.json`\n- Machine evidence SHA-256: `0415f980dc89c38c82d32b209ad21d0c519be2b9e4a15a110d99d9605fee4a6b`\n- Covers: (not explicitly mapped)\n\n## Command\n\n`builtin:execution-acceptance`\n\n## Output Digest\n\n`4fea0511480a981ca0ccecf8f595413da4ed4d0306dba1f6ecd255062434f03f`\n\nThe full bounded output and structured details are retained in the machine evidence artifact.\n",
+  "content": "---\nartifact_id: \"EVID-0564\"\ntitle: \"Verification Evidence EVID-0564\"\ntype: \"verification-evidence\"\nversion: \"1.0.0\"\nstatus: \"SUPERSEDED\"\nauthority: \"evidence-authoritative\"\ncreated: \"2027-01-01\"\nupdated: \"2027-01-01\"\n---\n\n# EVID-0564 — Verification Evidence\n\n- Target: WP-MVP-0006\n- Execution: EXEC-0011\n- Profile: wp\n- Validator: execution-acceptance\n- Kind: acceptance\n- Result: PASSED\n- Exit code: 0\n- Source fingerprint: `scope-v2:424b10d07e7b4b91c43e20991a2ecd9f7e010a17ab359c844ca53d4603d65f0f`\n- Environment fingerprint: `6b2b77ae2f9214f829f26c208020756f4f91d4cc431035d75e53f65f74476ebe`\n- Machine evidence: `.eos/evidence/EVID-0564.json`\n- Machine evidence SHA-256: `0415f980dc89c38c82d32b209ad21d0c519be2b9e4a15a110d99d9605fee4a6b`\n- Covers: (not explicitly mapped)\n\n## Command\n\n`builtin:execution-acceptance`\n\n## Output Digest\n\n`4fea0511480a981ca0ccecf8f595413da4ed4d0306dba1f6ecd255062434f03f`\n\nThe full bounded output and structured details are retained in the machine evidence artifact.\n",
   "document_id": "doc:engineering%2Fevidence%2FEVID-0564.md",
   "generation": {
     "deterministic": true,
@@ -11,7 +11,7 @@
   "metadata": {
     "document_type": "engineering-control",
     "normative": true,
-    "summary": "--- artifactid: \"EVID-0564\" title: \"Verification Evidence EVID-0564\" type: \"verification-evidence\" version: \"1.0.0\" status: \"VALIDATED\" authority: \"evidence-authoritative\" created: \"2027-01-01\" updated: \"2027-01-01\" ---",
+    "summary": "--- artifactid: \"EVID-0564\" title: \"Verification Evidence EVID-0564\" type: \"verification-evidence\" version: \"1.0.0\" status: \"SUPERSEDED\" authority: \"evidence-authoritative\" created: \"2027-01-01\" updated: \"2027-01-01\" ---",
     "title": "EVID-0564 — Verification Evidence"
   },
   "relations": [],
@@ -24,7 +24,7 @@
       "line_end": 11,
       "line_start": 1,
       "section_id": "preamble",
-      "text": "---\nartifact_id: \"EVID-0564\"\ntitle: \"Verification Evidence EVID-0564\"\ntype: \"verification-evidence\"\nversion: \"1.0.0\"\nstatus: \"VALIDATED\"\nauthority: \"evidence-authoritative\"\ncreated: \"2027-01-01\"\nupdated: \"2027-01-01\"\n---",
+      "text": "---\nartifact_id: \"EVID-0564\"\ntitle: \"Verification Evidence EVID-0564\"\ntype: \"verification-evidence\"\nversion: \"1.0.0\"\nstatus: \"SUPERSEDED\"\nauthority: \"evidence-authoritative\"\ncreated: \"2027-01-01\"\nupdated: \"2027-01-01\"\n---",
       "title": "Preamble"
     },
     {
@@ -56,12 +56,12 @@
     }
   ],
   "source": {
-    "bytes": 1002,
+    "bytes": 1003,
     "canonical": true,
     "language": "markdown",
     "lines": 35,
     "media_type": "text/markdown",
     "path": "engineering/evidence/EVID-0564.md",
-    "sha256": "d4f8cf129ebbef1e4a9b8f5407c44b78f07f768b81f3031e6ceec5d97a1391c3"
+    "sha256": "b2d16ec4be7261d5ab5687dae0e0ac74e98d333193a36524fc9e97bbe9c9a6f4"
   }
 }
