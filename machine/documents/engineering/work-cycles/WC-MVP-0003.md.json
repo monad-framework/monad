@@ -1,5 +1,5 @@
 {
-  "content": "# WC-MVP-0003 — Semantic graph\n\n**Status:** AUTHORIZED\n\n## Sprint goal\n\nUnder PI-MVP-001, represent the repository knowledge required by MVP-C03 as a deterministic graph with explicit provenance and uncertainty. Entry requires the closed parsing and resolution cycle and verified local relation candidates.\n\n## Planned packets\n\n- WP-MVP-0007 defines the ontology and local invariants.\n- WP-MVP-0008 constructs the graph and handles duplicates and conflicts.\n- WP-MVP-0009 checks graph integrity and provenance.\n\nEach packet requires its own Ready, authorization, START and execution contract. Only the first is in the current implementation scope.\n\n## Authority and exit\n\nFollow FR-003, ADR-0001, ADR-0003 through ADR-0005, DATA-SOURCE-0001 and TECH-INGEST-0003. Keep the model local to monad-core. No remote lookups, inferred claims, new persistence layer or public interchange schema. Exit requires accepted child evidence, equivalent outputs under input permutations, explicit unresolved references, traceable source and rule identities, cycle review and retrospective.\n",
+  "content": "# WC-MVP-0003 — Semantic graph\n\n**Status:** ACTIVE\n\n## Sprint goal\n\nUnder PI-MVP-001, represent the repository knowledge required by MVP-C03 as a deterministic graph with explicit provenance and uncertainty. Entry requires the closed parsing and resolution cycle and verified local relation candidates.\n\n## Planned packets\n\n- WP-MVP-0007 defines the ontology and local invariants.\n- WP-MVP-0008 constructs the graph and handles duplicates and conflicts.\n- WP-MVP-0009 checks graph integrity and provenance.\n\nEach packet requires its own Ready, authorization, START and execution contract. Only the first is in the current implementation scope.\n\n## Authority and exit\n\nFollow FR-003, ADR-0001, ADR-0003 through ADR-0005, DATA-SOURCE-0001 and TECH-INGEST-0003. Keep the model local to monad-core. No remote lookups, inferred claims, new persistence layer or public interchange schema. Exit requires accepted child evidence, equivalent outputs under input permutations, explicit unresolved references, traceable source and rule identities, cycle review and retrospective.\n",
   "document_id": "doc:engineering%2Fwork-cycles%2FWC-MVP-0003.md",
   "generation": {
     "deterministic": true,
@@ -16,7 +16,7 @@
   "metadata": {
     "document_type": "engineering-control",
     "normative": true,
-    "summary": "Status: AUTHORIZED",
+    "summary": "Status: ACTIVE",
     "title": "WC-MVP-0003 — Semantic graph"
   },
   "relations": [],
@@ -29,7 +29,7 @@
       "line_end": 4,
       "line_start": 1,
       "section_id": "wc-mvp-0003-semantic-graph",
-      "text": "# WC-MVP-0003 — Semantic graph\n\n**Status:** AUTHORIZED",
+      "text": "# WC-MVP-0003 — Semantic graph\n\n**Status:** ACTIVE",
       "title": "WC-MVP-0003 — Semantic graph"
     },
     {
@@ -66,12 +66,12 @@
     }
   ],
   "source": {
-    "bytes": 1075,
+    "bytes": 1071,
     "canonical": true,
     "language": "markdown",
     "lines": 19,
     "media_type": "text/markdown",
     "path": "engineering/work-cycles/WC-MVP-0003.md",
-    "sha256": "f9aa2db082b96b11299c83689a3abcd3618c0920846e6fa86174468492fafb53"
+    "sha256": "a93d733f3e6f51dff8a05c0ce4c58ce961b0a78416a628d83ad542faf44738df"
   }
 }

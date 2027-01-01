@@ -1,6 +1,6 @@
 # WC-MVP-0003 — Semantic graph
 
-**Status:** AUTHORIZED
+**Status:** ACTIVE
 
 ## Sprint goal
 
