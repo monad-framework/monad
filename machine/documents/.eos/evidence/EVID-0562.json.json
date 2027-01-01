@@ -1,0 +1,46 @@
+{
+  "content": "{\n  \"command\": \"eos-core:verify --strict\",\n  \"covers\": [],\n  \"created\": \"2027-01-01T10:15:36Z\",\n  \"details\": {},\n  \"environment\": {\n    \"bash\": \"GNU bash, version 5.2.37(1)-release (x86_64-pc-linux-gnu)\",\n    \"bun\": \"\",\n    \"cargo\": \"cargo 1.95.0 (f2d3ce0bd 2026-03-21)\",\n    \"git\": \"git version 2.56.1\",\n    \"go\": \"Go: Unknown option: version\",\n    \"hostname\": \"12e27e5c41e9\",\n    \"lockfiles\": {\n      \"Cargo.lock\": \"e09bc02c0f75aa61e64518f5528f325e7ba8cd11c1933b5e33f71a4e0e9c7496\",\n      \"apps/workbench/bun.lock\": \"68c6e57e6b603a5dbabd7610808e522206ea715018a70176f24727b7d2382405\"\n    },\n    \"machine\": \"x86_64\",\n    \"node\": \"v24.22.3\",\n    \"platform\": \"Linux-6.18.64-x86_64-with-glibc2.41\",\n    \"python\": \"3.12.14\",\n    \"rustc\": \"rustc 1.95.0 (59807616e 2026-04-14)\"\n  },\n  \"environment_hash\": \"6b2b77ae2f9214f829f26c208020756f4f91d4cc431035d75e53f65f74476ebe\",\n  \"execution\": \"EXEC-0011\",\n  \"exit_code\": 0,\n  \"id\": \"EVID-0562\",\n  \"kind\": \"integrity\",\n  \"output\": \"registered artifacts: 604\\nevents: 1873\\noverrides: 0\\ntrace edges: 1358\\nprogram increments: 2\\nwork cycles: 4\\nwork packets: 8\\nopen stale records: 0\\ntrace coverage: 70.0%\\nwarnings:\\n  WARN registered Markdown artifact has no EOS front matter: governance/terminology.md\\n  WARN registered Markdown artifact has no EOS front matter: vision/problem-statement.md\\n  WARN registered Markdown artifact has no EOS front matter: vision/product-vision.md\\n  WARN registered Markdown artifact has no EOS front matter: vision/principles.md\\n  WARN registered Markdown artifact has no EOS front matter: vision/goals.md\\n  WARN registered Markdown artifact has no EOS front matter: vision/non-goals.md\\n  WARN registered Markdown artifact has no EOS front matter: product/personas.md\\n  WARN registered Markdown artifact has no EOS front matter: product/use-cases.md\\n  WARN registered Markdown artifact has no EOS front matter: product/user-journeys.md\\n  WARN registered Markdown artifact has no EOS front matter: product/capabilities.md\\n  WARN registered Markdown artifact has no EOS front matter: product/product-requirements.md\\n  WARN registered Markdown artifact has no EOS front matter: product/constraints.md\\n  WARN registered Markdown artifact has no EOS front matter: architecture/quality-attributes.md\\n  WARN registered Markdown artifact has no EOS front matter: architecture/context.md\\n  WARN registered Markdown artifact has no EOS front matter: architecture/system-boundaries.md\\n  WARN registered Markdown artifact has no EOS front matter: research/questions.md\\n  WARN registered Markdown artifact has no EOS front matter: architecture/overview.md\\n  WARN registered Markdown artifact has no EOS front matter: engineering/increments/PI-001.md\\n  WARN registered Markdown artifact has no EOS front matter: engineering/work-cycles/WC-0001.md\\n  WARN registered Markdown artifact has no EOS front matter: engineering/work-packets/WP-0001.md\\nRESULT: PASS\\n\",\n  \"output_hash\": \"99b678a7ba9bcf2c02e0c500d4ea53898fcd8c235cc1f85a4c14468ad989ceb6\",\n  \"producer\": {\n    \"actor\": \"agent\",\n    \"commit\": \"ff3ef0aab5c7a61d5e47a9ec0ff2b64226e837ed\"\n  },\n  \"profile\": \"wp\",\n  \"result\": \"PASSED\",\n  \"source_hash\": \"scope-v2:424b10d07e7b4b91c43e20991a2ecd9f7e010a17ab359c844ca53d4603d65f0f\",\n  \"target\": \"WP-MVP-0006\",\n  \"validator\": \"eos-integrity\"\n}\n",
+  "document_id": "doc:.eos%2Fevidence%2FEVID-0562.json",
+  "generation": {
+    "deterministic": true,
+    "tool": "sync-machine-docs",
+    "version": "1.0.0"
+  },
+  "identifiers": [
+    "WC-0001",
+    "WP-0001"
+  ],
+  "links": [],
+  "metadata": {
+    "document_type": "project-source",
+    "normative": false,
+    "summary": "Canonical json source for .eos/evidence/EVID-0562.json.",
+    "title": "Evid 0562"
+  },
+  "relations": [],
+  "schema": "machine/schemas/document.schema.json",
+  "schema_version": "1.0.0",
+  "sections": [
+    {
+      "identifiers": [
+        "WC-0001",
+        "WP-0001"
+      ],
+      "level": 1,
+      "line_end": 39,
+      "line_start": 1,
+      "section_id": "content",
+      "text": "{\n  \"command\": \"eos-core:verify --strict\",\n  \"covers\": [],\n  \"created\": \"2027-01-01T10:15:36Z\",\n  \"details\": {},\n  \"environment\": {\n    \"bash\": \"GNU bash, version 5.2.37(1)-release (x86_64-pc-linux-gnu)\",\n    \"bun\": \"\",\n    \"cargo\": \"cargo 1.95.0 (f2d3ce0bd 2026-03-21)\",\n    \"git\": \"git version 2.56.1\",\n    \"go\": \"Go: Unknown option: version\",\n    \"hostname\": \"12e27e5c41e9\",\n    \"lockfiles\": {\n      \"Cargo.lock\": \"e09bc02c0f75aa61e64518f5528f325e7ba8cd11c1933b5e33f71a4e0e9c7496\",\n      \"apps/workbench/bun.lock\": \"68c6e57e6b603a5dbabd7610808e522206ea715018a70176f24727b7d2382405\"\n    },\n    \"machine\": \"x86_64\",\n    \"node\": \"v24.22.3\",\n    \"platform\": \"Linux-6.18.64-x86_64-with-glibc2.41\",\n    \"python\": \"3.12.14\",\n    \"rustc\": \"rustc 1.95.0 (59807616e 2026-04-14)\"\n  },\n  \"environment_hash\": \"6b2b77ae2f9214f829f26c208020756f4f91d4cc431035d75e53f65f74476ebe\",\n  \"execution\": \"EXEC-0011\",\n  \"exit_code\": 0,\n  \"id\": \"EVID-0562\",\n  \"kind\": \"integrity\",\n  \"output\": \"registered artifacts: 604\\nevents: 1873\\noverrides: 0\\ntrace edges: 1358\\nprogram increments: 2\\nwork cycles: 4\\nwork packets: 8\\nopen stale records: 0\\ntrace coverage: 70.0%\\nwarnings:\\n  WARN registered Markdown artifact has no EOS front matter: governance/terminology.md\\n  WARN registered Markdown artifact has no EOS front matter: vision/problem-statement.md\\n  WARN registered Markdown artifact has no EOS front matter: vision/product-vision.md\\n  WARN registered Markdown artifact has no EOS front matter: vision/principles.md\\n  WARN registered Markdown artifact has no EOS front matter: vision/goals.md\\n  WARN registered Markdown artifact has no EOS front matter: vision/non-goals.md\\n  WARN registered Markdown artifact has no EOS front matter: product/personas.md\\n  WARN registered Markdown artifact has no EOS front matter: product/use-cases.md\\n  WARN registered Markdown artifact has no EOS front matter: product/user-journeys.md\\n  WARN registered Markdown artifact has no EOS front matter: product/capabilities.md\\n  WARN registered Markdown artifact has no EOS front matter: product/product-requirements.md\\n  WARN registered Markdown artifact has no EOS front matter: product/constraints.md\\n  WARN registered Markdown artifact has no EOS front matter: architecture/quality-attributes.md\\n  WARN registered Markdown artifact has no EOS front matter: architecture/context.md\\n  WARN registered Markdown artifact has no EOS front matter: architecture/system-boundaries.md\\n  WARN registered Markdown artifact has no EOS front matter: research/questions.md\\n  WARN registered Markdown artifact has no EOS front matter: architecture/overview.md\\n  WARN registered Markdown artifact has no EOS front matter: engineering/increments/PI-001.md\\n  WARN registered Markdown artifact has no EOS front matter: engineering/work-cycles/WC-0001.md\\n  WARN registered Markdown artifact has no EOS front matter: engineering/work-packets/WP-0001.md\\nRESULT: PASS\\n\",\n  \"output_hash\": \"99b678a7ba9bcf2c02e0c500d4ea53898fcd8c235cc1f85a4c14468ad989ceb6\",\n  \"producer\": {\n    \"actor\": \"agent\",\n    \"commit\": \"ff3ef0aab5c7a61d5e47a9ec0ff2b64226e837ed\"\n  },\n  \"profile\": \"wp\",\n  \"result\": \"PASSED\",\n  \"source_hash\": \"scope-v2:424b10d07e7b4b91c43e20991a2ecd9f7e010a17ab359c844ca53d4603d65f0f\",\n  \"target\": \"WP-MVP-0006\",\n  \"validator\": \"eos-integrity\"\n}",
+      "title": "Evid 0562"
+    }
+  ],
+  "source": {
+    "bytes": 3319,
+    "canonical": true,
+    "language": "json",
+    "lines": 39,
+    "media_type": "application/json",
+    "path": ".eos/evidence/EVID-0562.json",
+    "sha256": "c9a02b45395743b08a9784776ac1998a35e26f2071ec13982468af43d474acd1"
+  }
+}
