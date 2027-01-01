@@ -1,0 +1,133 @@
+{
+  "agent_result": {
+    "acceptance_criteria": [
+      {
+        "criterion": "US-021",
+        "evidence": "Tests verify stable source, document and governed identifier roles using actual parser output.",
+        "status": "passed"
+      },
+      {
+        "criterion": "US-022",
+        "evidence": "Definition, declaration and document references expose typed endpoints. YAML resolves to a source, Markdown to a document.",
+        "status": "passed"
+      },
+      {
+        "criterion": "US-023",
+        "evidence": "Tests verify referring identity, lexical keys, spans, same-document anchors and distinct sources. Six uncertain and rejected outcomes yield no edge.",
+        "status": "passed"
+      },
+      {
+        "criterion": "Failure evidence",
+        "evidence": "Invalid assertions retain referring source and span. Raw text and rule are retained in validated reference evidence.",
+        "status": "passed"
+      },
+      {
+        "criterion": "Determinism and safety",
+        "evidence": "Rotated inputs with reversed ambiguous targets yield equal ordered relations. No runtime I/O or new dependencies.",
+        "status": "passed"
+      },
+      {
+        "criterion": "Documentation and synchronization",
+        "evidence": "Module documentation explains local boundaries. Machine companions generated and checked alongside implementation.",
+        "status": "passed"
+      }
+    ],
+    "changed_files": [
+      "crates/monad-core/src/lib.rs",
+      "crates/monad-core/src/ontology.rs",
+      "crates/monad-core/tests/ontology.rs",
+      "machine/corpus.jsonl",
+      "machine/documents/crates/monad-core/src/lib.rs.json",
+      "machine/documents/crates/monad-core/src/ontology.rs.json",
+      "machine/documents/crates/monad-core/tests/ontology.rs.json",
+      "machine/graph.json",
+      "machine/manifest.json"
+    ],
+    "execution_id": "EXEC-0012",
+    "proposed_commit_message": "feat(core): define typed semantic graph nodes and local relation invariants",
+    "risks": [
+      "The model checks local claims. Complete index membership and cross-document integrity require later graph work.",
+      "Ordering is an in-memory convention without a stable wire encoding."
+    ],
+    "status": "completed",
+    "summary": "Typed local graph ontology in monad-core at d0f976866672d77dd8e732fdc73889243c8fcf35.",
+    "target": "WP-MVP-0007",
+    "unresolved_issues": [],
+    "validation": [
+      {
+        "command": "cargo fmt --all -- --check",
+        "exit_code": 0,
+        "summary": "Formatting passed"
+      },
+      {
+        "command": "cargo test --workspace --locked",
+        "exit_code": 0,
+        "summary": "173 tests passed"
+      },
+      {
+        "command": "cargo test --locked -p monad-core --test ontology",
+        "exit_code": 0,
+        "summary": "Six integration tests passed"
+      },
+      {
+        "command": "cargo clippy --locked -p monad-core --all-targets -- -D warnings -A clippy::large_enum_variant",
+        "exit_code": 0,
+        "summary": "Passed with existing allowance"
+      },
+      {
+        "command": "cargo run --locked -q -p monad-cli -- bootstrap",
+        "exit_code": 0,
+        "summary": "Bootstrap JSON parsed"
+      },
+      {
+        "command": "python3 tools/eos/trace_integrity.py && python3 scripts/sync-machine-docs.py --check",
+        "exit_code": 0,
+        "summary": "1364 edges and 2521 synchronized sources on product baseline"
+      },
+      {
+        "command": "scripts/eos verify --strict",
+        "exit_code": 0,
+        "summary": "Passed on a separate checkout of d0f9768 after native refresh of the six predecessor profiles. Integration repeats this validation separately."
+      }
+    ]
+  },
+  "eos_observation": {
+    "actual_changed_files": [
+      "crates/monad-core/src/lib.rs",
+      "crates/monad-core/src/ontology.rs",
+      "crates/monad-core/tests/ontology.rs",
+      "machine/corpus.jsonl",
+      "machine/documents/crates/monad-core/src/lib.rs.json",
+      "machine/documents/crates/monad-core/src/ontology.rs.json",
+      "machine/documents/crates/monad-core/tests/ontology.rs.json",
+      "machine/graph.json",
+      "machine/manifest.json"
+    ],
+    "declared_but_not_actual": [],
+    "declared_changed_files": [
+      "crates/monad-core/src/lib.rs",
+      "crates/monad-core/src/ontology.rs",
+      "crates/monad-core/tests/ontology.rs",
+      "machine/corpus.jsonl",
+      "machine/documents/crates/monad-core/src/lib.rs.json",
+      "machine/documents/crates/monad-core/src/ontology.rs.json",
+      "machine/documents/crates/monad-core/tests/ontology.rs.json",
+      "machine/graph.json",
+      "machine/manifest.json"
+    ],
+    "scope": {
+      "directives": {
+        "allowed": [
+          "*",
+          "**/*"
+        ],
+        "allowed_governed": [],
+        "forbidden": []
+      },
+      "passed": true,
+      "violations": []
+    },
+    "undeclared_actual": []
+  },
+  "ingested": "2027-01-01T13:12:26Z"
+}
