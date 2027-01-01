@@ -22,6 +22,9 @@ jobs:
       - name: Check out the reviewed revision
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
 
+      - name: Verify machine-document reproducibility regressions
+        run: python3 scripts/test-sync-machine-docs-worktree.py
+
       - name: Verify generated semantic companions
         shell: bash
         run: python3 scripts/sync-machine-docs.py --check
