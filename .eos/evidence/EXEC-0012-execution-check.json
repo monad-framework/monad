@@ -1,0 +1,85 @@
+{
+  "actual_changed_files": [
+    "crates/monad-core/src/lib.rs",
+    "crates/monad-core/src/ontology.rs",
+    "crates/monad-core/tests/ontology.rs",
+    "machine/corpus.jsonl",
+    "machine/documents/crates/monad-core/src/lib.rs.json",
+    "machine/documents/crates/monad-core/src/ontology.rs.json",
+    "machine/documents/crates/monad-core/tests/ontology.rs.json",
+    "machine/graph.json",
+    "machine/manifest.json"
+  ],
+  "checked": "2027-01-01T13:12:27Z",
+  "checks": {
+    "contract_valid": true,
+    "declared_diff_matches_actual": true,
+    "result_ingested": true,
+    "scope_passed": true
+  },
+  "contract": {
+    "canonical_governing_hash": "6340736216261ad328a83b6143b546c976987c2eef50a75533c2bf3792045964",
+    "checks": [
+      {
+        "check": "contract_hash",
+        "detail": "expected=3c966f216f2c50e12790d149213adcc67fd19a48d61fa002341db9bce20ecbd0 calculated=3c966f216f2c50e12790d149213adcc67fd19a48d61fa002341db9bce20ecbd0",
+        "passed": true
+      },
+      {
+        "check": "worktree_governing_inputs_unchanged",
+        "detail": "expected=6340736216261ad328a83b6143b546c976987c2eef50a75533c2bf3792045964 worktree=6340736216261ad328a83b6143b546c976987c2eef50a75533c2bf3792045964",
+        "passed": true
+      },
+      {
+        "check": "canonical_governing_inputs_unchanged",
+        "detail": "expected=6340736216261ad328a83b6143b546c976987c2eef50a75533c2bf3792045964 canonical=6340736216261ad328a83b6143b546c976987c2eef50a75533c2bf3792045964",
+        "passed": true
+      },
+      {
+        "check": "baseline_is_ancestor",
+        "detail": "baseline=1026eae76d5048486e4f99327ee09c5f309da51b head=d0f976866672d77dd8e732fdc73889243c8fcf35",
+        "passed": true
+      },
+      {
+        "check": "expected_branch",
+        "detail": "expected=wp/mvp-0007 actual=wp/mvp-0007",
+        "passed": true
+      }
+    ],
+    "execution_id": "EXEC-0012",
+    "passed": true,
+    "target": "WP-MVP-0007",
+    "worktree_governing_hash": "6340736216261ad328a83b6143b546c976987c2eef50a75533c2bf3792045964"
+  },
+  "declared_changed_files": [
+    "crates/monad-core/src/lib.rs",
+    "crates/monad-core/src/ontology.rs",
+    "crates/monad-core/tests/ontology.rs",
+    "machine/corpus.jsonl",
+    "machine/documents/crates/monad-core/src/lib.rs.json",
+    "machine/documents/crates/monad-core/src/ontology.rs.json",
+    "machine/documents/crates/monad-core/tests/ontology.rs.json",
+    "machine/graph.json",
+    "machine/manifest.json"
+  ],
+  "environment_drift": {
+    "head_changed": true,
+    "lockfiles_changed": false,
+    "tool_changes": {}
+  },
+  "execution_id": "EXEC-0012",
+  "passed": true,
+  "scope": {
+    "directives": {
+      "allowed": [
+        "*",
+        "**/*"
+      ],
+      "allowed_governed": [],
+      "forbidden": []
+    },
+    "passed": true,
+    "violations": []
+  },
+  "target": "WP-MVP-0007"
+}
