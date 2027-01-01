@@ -496,6 +496,26 @@ fn segment_matches(pattern: &str, text: &str) -> bool {
     states[pattern.len()][text.len()]
 }
 
+/// Determine whether an absent lexical target could have been discovered.
+/// A positive answer never establishes that a source exists.
+pub(crate) fn configured_target(path: &str, config: &EffectiveConfiguration) -> bool {
+    let pruned = |p: &str| {
+        DEFAULT_EXCLUDES
+            .iter()
+            .any(|pattern| glob_matches(pattern, p))
+            || excluded(p, &config.exclude_paths.value)
+    };
+    source_kind(path).is_some()
+        && !pruned(path)
+        && !path.match_indices('/').any(|(i, _)| pruned(&path[..i]))
+        && config.artifacts.values().any(|patterns| {
+            patterns
+                .value
+                .iter()
+                .any(|pattern| glob_matches(pattern, path))
+        })
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;

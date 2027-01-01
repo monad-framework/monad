@@ -20,4 +20,5 @@ pub mod harness_verification;
 pub mod harness_workspace_read;
 pub mod identity;
 pub mod markdown;
+pub mod resolution;
 pub mod workspace;
