@@ -1,0 +1,173 @@
+{
+  "content": "---\nartifact_id: \"REV-WP-MVP-0007\"\ntitle: \"WP-MVP-0007 Engineering Review\"\ntype: \"review\"\nversion: \"0.1.0\"\nstatus: \"In Review\"\nauthority: \"review-authoritative\"\ncreated: \"2027-01-01\"\nupdated: \"2027-01-01\"\n---\n\n# WP-MVP-0007 — Engineering Review\n\n**Decision:** PENDING\n\n## Target\n\n- Artifact: `engineering/work-packets/WP-MVP-0007.md`\n- State at review start: VERIFYING\n- Review generated: 2027-01-01T13:15:29Z\n- Git HEAD: fff1281c8283fae512cc9643da6b1b4f2f93ec5f\n\n## Deterministic Verification\n\n**Result:** PASS\n\n```text\nregistered artifacts: 628\nevents: 1954\noverrides: 0\ntrace edges: 1394\nprogram increments: 2\nwork cycles: 4\nwork packets: 8\nopen stale records: 0\ntrace coverage: 70.0%\nwarnings:\n  WARN registered Markdown artifact has no EOS front matter: governance/terminology.md\n  WARN registered Markdown artifact has no EOS front matter: vision/problem-statement.md\n  WARN registered Markdown artifact has no EOS front matter: vision/product-vision.md\n  WARN registered Markdown artifact has no EOS front matter: vision/principles.md\n  WARN registered Markdown artifact has no EOS front matter: vision/goals.md\n  WARN registered Markdown artifact has no EOS front matter: vision/non-goals.md\n  WARN registered Markdown artifact has no EOS front matter: product/personas.md\n  WARN registered Markdown artifact has no EOS front matter: product/use-cases.md\n  WARN registered Markdown artifact has no EOS front matter: product/user-journeys.md\n  WARN registered Markdown artifact has no EOS front matter: product/capabilities.md\n  WARN registered Markdown artifact has no EOS front matter: product/product-requirements.md\n  WARN registered Markdown artifact has no EOS front matter: product/constraints.md\n  WARN registered Markdown artifact has no EOS front matter: architecture/quality-attributes.md\n  WARN registered Markdown artifact has no EOS front matter: architecture/context.md\n  WARN registered Markdown artifact has no EOS front matter: architecture/system-boundaries.md\n  WARN registered Markdown artifact has no EOS front matter: research/questions.md\n  WARN registered Markdown artifact has no EOS front matter: architecture/overview.md\n  WARN registered Markdown artifact has no EOS front matter: engineering/increments/PI-001.md\n  WARN registered Markdown artifact has no EOS front matter: engineering/work-cycles/WC-0001.md\n  WARN registered Markdown artifact has no EOS front matter: engineering/work-packets/WP-0001.md\nRESULT: PASS\n```\n\n## Scope Conformance\n\nPR #517 integrates the ontology module, one module export and six integration tests. The Rust tree matches d0f976866672d77dd8e732fdc73889243c8fcf35. The remaining files record predecessor validation and machine projections.\n\n## Requirements / Specification Conformance\n\nFR-003 and MVP-C03 require deterministic identities, typed relationships and explainable uncertainty. The ontology reuses DATA-SOURCE-0001 identity values and TECH-INGEST-0003 relation evidence. An unresolved mention never produces a synthetic endpoint.\n\n## Architecture Conformance\n\nThe local vocabulary stays in monad-core under ADR-0001 and ADR-0003 through ADR-0005. It introduces no dependency, wire format, graph collection, traversal or execution capability.\n\n## Acceptance Criteria Evidence\n\n- US-021. Source, document and namespaced identifier nodes have distinct Rust variants. Definitions and declarations validate the source and derived document identity.\n- US-022. Constructors determine endpoint roles for Defines, Declares and References. A discovered YAML target can retain only its source identity. Document links and governed references preserve their original evidence.\n- US-023. Tests reject malformed keys, out-of-range spans, inconsistent self-references, invalid anchors and ambiguous groups without distinct sources. Six uncertain or rejected outcomes retain evidence without producing edges. Permuting candidates and reversing ambiguous alternatives preserves ordered facts.\n\n## Test / Validation Evidence\n\nAll 173 locked workspace tests passed, including six tests in crates/monad-core/tests/ontology.rs. Formatting, core Clippy with the existing large_enum_variant allowance and CLI bootstrap JSON passed. All 12 PR checks passed. The wp profile passed integrity (EVID-0583) and execution acceptance (EVID-0585). EVID-0584 records the optional repository validator skip because its command list is empty.\n\n## Security / Reliability Findings\n\nThe ontology performs no I/O, inference or execution. The test fixture exercises actual bootstrap, configuration parsing, Markdown parsing and the resolver. A regression case verifies that conflicting claims for one source cannot establish distinct alternatives.\n\n## Traceability Findings\n\nPR #512 closed WP-MVP-0006. PRs #513 through #516 established the cycle, packet authority, START and EXEC-0012 lifecycle. The execution check matched all nine declared files. PR #517 retained existing evidence payloads and added EVID-0565 through EVID-0582.\n\n## Blocking Findings\n\nNo blocking technical finding identified. Formal owner acceptance and closure remain outstanding.\n\n## Non-Blocking Findings\n\nThe model assumes resolver output from one consistent snapshot. Checking all targets against an assembled graph and defining a persistent encoding remain outside this packet. Local ordering is not a wire contract.\n\n## Decision\n\nCodex recommends acceptance on the evidence above. The formal decision remains pending. This review does not close the packet or authorize subsequent work.\n",
+  "document_id": "doc:engineering%2Freviews%2FWP-MVP-0007-REVIEW.md",
+  "generation": {
+    "deterministic": true,
+    "tool": "sync-machine-docs",
+    "version": "1.0.0"
+  },
+  "identifiers": [
+    "ADR-0001",
+    "ADR-0003",
+    "ADR-0005",
+    "FR-003",
+    "WC-0001",
+    "WP-0001"
+  ],
+  "links": [],
+  "metadata": {
+    "document_type": "engineering-control",
+    "normative": true,
+    "summary": "--- artifactid: \"REV-WP-MVP-0007\" title: \"WP-MVP-0007 Engineering Review\" type: \"review\" version: \"0.1.0\" status: \"In Review\" authority: \"review-authoritative\" created: \"2027-01-01\" updated: \"2027-01-01\" ---",
+    "title": "WP-MVP-0007 — Engineering Review"
+  },
+  "relations": [],
+  "schema": "machine/schemas/document.schema.json",
+  "schema_version": "1.0.0",
+  "sections": [
+    {
+      "identifiers": [],
+      "level": 0,
+      "line_end": 11,
+      "line_start": 1,
+      "section_id": "preamble",
+      "text": "---\nartifact_id: \"REV-WP-MVP-0007\"\ntitle: \"WP-MVP-0007 Engineering Review\"\ntype: \"review\"\nversion: \"0.1.0\"\nstatus: \"In Review\"\nauthority: \"review-authoritative\"\ncreated: \"2027-01-01\"\nupdated: \"2027-01-01\"\n---",
+      "title": "Preamble"
+    },
+    {
+      "identifiers": [],
+      "level": 1,
+      "line_end": 15,
+      "line_start": 12,
+      "section_id": "wp-mvp-0007-engineering-review",
+      "text": "# WP-MVP-0007 — Engineering Review\n\n**Decision:** PENDING",
+      "title": "WP-MVP-0007 — Engineering Review"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 22,
+      "line_start": 16,
+      "section_id": "target",
+      "text": "## Target\n\n- Artifact: `engineering/work-packets/WP-MVP-0007.md`\n- State at review start: VERIFYING\n- Review generated: 2027-01-01T13:15:29Z\n- Git HEAD: fff1281c8283fae512cc9643da6b1b4f2f93ec5f",
+      "title": "Target"
+    },
+    {
+      "identifiers": [
+        "WC-0001",
+        "WP-0001"
+      ],
+      "level": 2,
+      "line_end": 60,
+      "line_start": 23,
+      "section_id": "deterministic-verification",
+      "text": "## Deterministic Verification\n\n**Result:** PASS\n\n```text\nregistered artifacts: 628\nevents: 1954\noverrides: 0\ntrace edges: 1394\nprogram increments: 2\nwork cycles: 4\nwork packets: 8\nopen stale records: 0\ntrace coverage: 70.0%\nwarnings:\n  WARN registered Markdown artifact has no EOS front matter: governance/terminology.md\n  WARN registered Markdown artifact has no EOS front matter: vision/problem-statement.md\n  WARN registered Markdown artifact has no EOS front matter: vision/product-vision.md\n  WARN registered Markdown artifact has no EOS front matter: vision/principles.md\n  WARN registered Markdown artifact has no EOS front matter: vision/goals.md\n  WARN registered Markdown artifact has no EOS front matter: vision/non-goals.md\n  WARN registered Markdown artifact has no EOS front matter: product/personas.md\n  WARN registered Markdown artifact has no EOS front matter: product/use-cases.md\n  WARN registered Markdown artifact has no EOS front matter: product/user-journeys.md\n  WARN registered Markdown artifact has no EOS front matter: product/capabilities.md\n  WARN registered Markdown artifact has no EOS front matter: product/product-requirements.md\n  WARN registered Markdown artifact has no EOS front matter: product/constraints.md\n  WARN registered Markdown artifact has no EOS front matter: architecture/quality-attributes.md\n  WARN registered Markdown artifact has no EOS front matter: architecture/context.md\n  WARN registered Markdown artifact has no EOS front matter: architecture/system-boundaries.md\n  WARN registered Markdown artifact has no EOS front matter: research/questions.md\n  WARN registered Markdown artifact has no EOS front matter: architecture/overview.md\n  WARN registered Markdown artifact has no EOS front matter: engineering/increments/PI-001.md\n  WARN registered Markdown artifact has no EOS front matter: engineering/work-cycles/WC-0001.md\n  WARN registered Markdown artifact has no EOS front matter: engineering/work-packets/WP-0001.md\nRESULT: PASS\n```",
+      "title": "Deterministic Verification"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 64,
+      "line_start": 61,
+      "section_id": "scope-conformance",
+      "text": "## Scope Conformance\n\nPR #517 integrates the ontology module, one module export and six integration tests. The Rust tree matches d0f976866672d77dd8e732fdc73889243c8fcf35. The remaining files record predecessor validation and machine projections.",
+      "title": "Scope Conformance"
+    },
+    {
+      "identifiers": [
+        "FR-003"
+      ],
+      "level": 2,
+      "line_end": 68,
+      "line_start": 65,
+      "section_id": "requirements-specification-conformance",
+      "text": "## Requirements / Specification Conformance\n\nFR-003 and MVP-C03 require deterministic identities, typed relationships and explainable uncertainty. The ontology reuses DATA-SOURCE-0001 identity values and TECH-INGEST-0003 relation evidence. An unresolved mention never produces a synthetic endpoint.",
+      "title": "Requirements / Specification Conformance"
+    },
+    {
+      "identifiers": [
+        "ADR-0001",
+        "ADR-0003",
+        "ADR-0005"
+      ],
+      "level": 2,
+      "line_end": 72,
+      "line_start": 69,
+      "section_id": "architecture-conformance",
+      "text": "## Architecture Conformance\n\nThe local vocabulary stays in monad-core under ADR-0001 and ADR-0003 through ADR-0005. It introduces no dependency, wire format, graph collection, traversal or execution capability.",
+      "title": "Architecture Conformance"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 78,
+      "line_start": 73,
+      "section_id": "acceptance-criteria-evidence",
+      "text": "## Acceptance Criteria Evidence\n\n- US-021. Source, document and namespaced identifier nodes have distinct Rust variants. Definitions and declarations validate the source and derived document identity.\n- US-022. Constructors determine endpoint roles for Defines, Declares and References. A discovered YAML target can retain only its source identity. Document links and governed references preserve their original evidence.\n- US-023. Tests reject malformed keys, out-of-range spans, inconsistent self-references, invalid anchors and ambiguous groups without distinct sources. Six uncertain or rejected outcomes retain evidence without producing edges. Permuting candidates and reversing ambiguous alternatives preserves ordered facts.",
+      "title": "Acceptance Criteria Evidence"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 82,
+      "line_start": 79,
+      "section_id": "test-validation-evidence",
+      "text": "## Test / Validation Evidence\n\nAll 173 locked workspace tests passed, including six tests in crates/monad-core/tests/ontology.rs. Formatting, core Clippy with the existing large_enum_variant allowance and CLI bootstrap JSON passed. All 12 PR checks passed. The wp profile passed integrity (EVID-0583) and execution acceptance (EVID-0585). EVID-0584 records the optional repository validator skip because its command list is empty.",
+      "title": "Test / Validation Evidence"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 86,
+      "line_start": 83,
+      "section_id": "security-reliability-findings",
+      "text": "## Security / Reliability Findings\n\nThe ontology performs no I/O, inference or execution. The test fixture exercises actual bootstrap, configuration parsing, Markdown parsing and the resolver. A regression case verifies that conflicting claims for one source cannot establish distinct alternatives.",
+      "title": "Security / Reliability Findings"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 90,
+      "line_start": 87,
+      "section_id": "traceability-findings",
+      "text": "## Traceability Findings\n\nPR #512 closed WP-MVP-0006. PRs #513 through #516 established the cycle, packet authority, START and EXEC-0012 lifecycle. The execution check matched all nine declared files. PR #517 retained existing evidence payloads and added EVID-0565 through EVID-0582.",
+      "title": "Traceability Findings"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 94,
+      "line_start": 91,
+      "section_id": "blocking-findings",
+      "text": "## Blocking Findings\n\nNo blocking technical finding identified. Formal owner acceptance and closure remain outstanding.",
+      "title": "Blocking Findings"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 98,
+      "line_start": 95,
+      "section_id": "non-blocking-findings",
+      "text": "## Non-Blocking Findings\n\nThe model assumes resolver output from one consistent snapshot. Checking all targets against an assembled graph and defining a persistent encoding remain outside this packet. Local ordering is not a wire contract.",
+      "title": "Non-Blocking Findings"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 101,
+      "line_start": 99,
+      "section_id": "decision",
+      "text": "## Decision\n\nCodex recommends acceptance on the evidence above. The formal decision remains pending. This review does not close the packet or authorize subsequent work.",
+      "title": "Decision"
+    }
+  ],
+  "source": {
+    "bytes": 5504,
+    "canonical": true,
+    "language": "markdown",
+    "lines": 101,
+    "media_type": "text/markdown",
+    "path": "engineering/reviews/WP-MVP-0007-REVIEW.md",
+    "sha256": "474a6d9ffbaf1b879b022902e84201732bbe80f8dbd9770c094b9deda2eed2bf"
+  }
+}

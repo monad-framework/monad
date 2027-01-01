@@ -1,5 +1,5 @@
 {
-  "content": "# WP-MVP-0007 — Semantic graph ontology\n\n**Status:** IN_PROGRESS\n**Epic:** EPIC-004\n**Feature:** F-004-01\n**Program Increment:** PI-MVP-001\n**Work Cycle:** WC-MVP-0003\n**Product Goal:** PG-001\n\n## Objective and authority\n\nDefine the in-memory vocabulary and local validity rules for MVP-C03 under FR-003 and QR-001. Follow product/backlog/MVP-BACKLOG.md, product/MVP-RELEASE-1.md, product/product-requirements.md and architecture/overview.md. ADR-0001 and ADR-0005 place this pure model in monad-core. ADR-0003, ADR-0004, DATA-SOURCE-0001 and TECH-INGEST-0003 govern identities, ingestion, resolution and source evidence. No additional ADR or external schema is required for this local vocabulary. It does not publish stable identifiers or a wire format.\n\n## Dependencies and scope\n\nUse the accepted outputs of WP-MVP-0003 through WP-MVP-0006. Require the semantic graph cycle and a distinct execution contract before implementation. Limit changes to crates/monad-core/src/ontology.rs, its module export in crates/monad-core/src/lib.rs, crates/monad-core/tests/ontology.rs and synchronized machine companions.\n\n## Acceptance criteria\n\n- [ ] US-021 distinguish source, parsed document and namespaced identifier nodes using existing stable identity types.\n- [ ] US-022 distinguish source-to-document definition, document-to-identifier declaration and document references. Preserve the original rule and resolution, including targets without a parsed document.\n- [ ] US-023 enforce local endpoint roles, identity consistency, nonempty keys, valid source ranges, same-document anchors and genuine ambiguity. Never turn uncertain outcomes into resolved edges.\n- [ ] Verify invalid and boundary inputs with typed, source-located failures. Preserve raw reference, range, source and rule for inspection.\n- [ ] Equivalent inputs yield equal ordered facts under permutations. Exercise real parser and resolver output and verify no new high-risk behavior.\n- [ ] Document invariants and synchronize deterministic machine projections.\n\n## Exclusions and compatibility\n\nNo graph assembly, global duplicate policy, graph-wide integrity traversal, new provenance subsystem, KIR serialization, persistence, CLI, inference, network, native execution or dependencies. WP-MVP-0008 and WP-MVP-0009 remain separate. Reuse existing identity values without changing their encoding.\n\n## Validation\n\nRun cargo test --locked -p monad-core --test ontology, cargo test --workspace --locked, cargo fmt --all -- --check and cargo clippy --locked -p monad-core --all-targets -- -D warnings -A clippy::large_enum_variant. Check python3 tools/eos/trace_integrity.py, python3 scripts/sync-machine-docs.py --check and scripts/eos verify --strict after integration. Record completion evidence in the execution result and packet review.\n",
+  "content": "# WP-MVP-0007 — Semantic graph ontology\n\n**Status:** IN_REVIEW\n**Epic:** EPIC-004\n**Feature:** F-004-01\n**Program Increment:** PI-MVP-001\n**Work Cycle:** WC-MVP-0003\n**Product Goal:** PG-001\n\n## Objective and authority\n\nDefine the in-memory vocabulary and local validity rules for MVP-C03 under FR-003 and QR-001. Follow product/backlog/MVP-BACKLOG.md, product/MVP-RELEASE-1.md, product/product-requirements.md and architecture/overview.md. ADR-0001 and ADR-0005 place this pure model in monad-core. ADR-0003, ADR-0004, DATA-SOURCE-0001 and TECH-INGEST-0003 govern identities, ingestion, resolution and source evidence. No additional ADR or external schema is required for this local vocabulary. It does not publish stable identifiers or a wire format.\n\n## Dependencies and scope\n\nUse the accepted outputs of WP-MVP-0003 through WP-MVP-0006. Require the semantic graph cycle and a distinct execution contract before implementation. Limit changes to crates/monad-core/src/ontology.rs, its module export in crates/monad-core/src/lib.rs, crates/monad-core/tests/ontology.rs and synchronized machine companions.\n\n## Acceptance criteria\n\n- [ ] US-021 distinguish source, parsed document and namespaced identifier nodes using existing stable identity types.\n- [ ] US-022 distinguish source-to-document definition, document-to-identifier declaration and document references. Preserve the original rule and resolution, including targets without a parsed document.\n- [ ] US-023 enforce local endpoint roles, identity consistency, nonempty keys, valid source ranges, same-document anchors and genuine ambiguity. Never turn uncertain outcomes into resolved edges.\n- [ ] Verify invalid and boundary inputs with typed, source-located failures. Preserve raw reference, range, source and rule for inspection.\n- [ ] Equivalent inputs yield equal ordered facts under permutations. Exercise real parser and resolver output and verify no new high-risk behavior.\n- [ ] Document invariants and synchronize deterministic machine projections.\n\n## Exclusions and compatibility\n\nNo graph assembly, global duplicate policy, graph-wide integrity traversal, new provenance subsystem, KIR serialization, persistence, CLI, inference, network, native execution or dependencies. WP-MVP-0008 and WP-MVP-0009 remain separate. Reuse existing identity values without changing their encoding.\n\n## Validation\n\nRun cargo test --locked -p monad-core --test ontology, cargo test --workspace --locked, cargo fmt --all -- --check and cargo clippy --locked -p monad-core --all-targets -- -D warnings -A clippy::large_enum_variant. Check python3 tools/eos/trace_integrity.py, python3 scripts/sync-machine-docs.py --check and scripts/eos verify --strict after integration. Record completion evidence in the execution result and packet review.\n",
   "document_id": "doc:engineering%2Fwork-packets%2FWP-MVP-0007.md",
   "generation": {
     "deterministic": true,
@@ -18,7 +18,7 @@
   "metadata": {
     "document_type": "engineering-control",
     "normative": true,
-    "summary": "Status: INPROGRESS Epic: EPIC-004 Feature: F-004-01 Program Increment: PI-MVP-001 Work Cycle: WC-MVP-0003 Product Goal: PG-001",
+    "summary": "Status: INREVIEW Epic: EPIC-004 Feature: F-004-01 Program Increment: PI-MVP-001 Work Cycle: WC-MVP-0003 Product Goal: PG-001",
     "title": "WP-MVP-0007 — Semantic graph ontology"
   },
   "relations": [],
@@ -31,7 +31,7 @@
       "line_end": 9,
       "line_start": 1,
       "section_id": "wp-mvp-0007-semantic-graph-ontology",
-      "text": "# WP-MVP-0007 — Semantic graph ontology\n\n**Status:** IN_PROGRESS\n**Epic:** EPIC-004\n**Feature:** F-004-01\n**Program Increment:** PI-MVP-001\n**Work Cycle:** WC-MVP-0003\n**Product Goal:** PG-001",
+      "text": "# WP-MVP-0007 — Semantic graph ontology\n\n**Status:** IN_REVIEW\n**Epic:** EPIC-004\n**Feature:** F-004-01\n**Program Increment:** PI-MVP-001\n**Work Cycle:** WC-MVP-0003\n**Product Goal:** PG-001",
       "title": "WP-MVP-0007 — Semantic graph ontology"
     },
     {
@@ -88,12 +88,12 @@
     }
   ],
   "source": {
-    "bytes": 2801,
+    "bytes": 2799,
     "canonical": true,
     "language": "markdown",
     "lines": 33,
     "media_type": "text/markdown",
     "path": "engineering/work-packets/WP-MVP-0007.md",
-    "sha256": "679107faf1e5e989623d2d3cde50bdfe4d70ba8dbf58224b36ce81e61395dcf4"
+    "sha256": "ef6f123ecd9e11fcfe744acd5244d886a654acc51cdadc54cc33a33c45158286"
   }
 }
