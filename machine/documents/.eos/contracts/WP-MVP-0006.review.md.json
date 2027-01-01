@@ -1,0 +1,141 @@
+{
+  "content": "# ChatGPT Review Contract — WP-MVP-0006\n\nReview the target against all applicable accepted higher-authority artifacts.\n\n## Target\n\n# WP-MVP-0006 — Local reference resolution\n\n**Status:** IN_REVIEW\n\n**Epic:** EPIC-003  \n**Feature:** F-003-04  \n**Program Increment:** PI-MVP-001  \n**Work Cycle:** WC-MVP-0002  \n**Product Goal:** PG-001\n\n## Objective\n\nResolve local governed identifiers and canonical file references deterministically into provenance-rich typed relation candidates while preserving missing, ambiguous, external, and noncanonical targets explicitly.\n\n## Governing authority\n\n- FR-002, FR-003, FR-004; QR-001, QR-003\n- ADR-0003, ADR-0004\n- DATA-SOURCE-0001\n- TECH-INGEST-0001/0002/0003\n- ADR-0005 (Accepted)\n\n## Dependencies\n\nWP-MVP-0004 and WP-MVP-0005 provide parsed reference candidates; WP-MVP-0003 provides stable identity. Full source index must be available before deterministic resolution. WP-MVP-0003 through WP-MVP-0005 are CLOSED in the reconciled baseline, and ADR-0005 is Accepted. Resolving the historical prerequisite block does not make this packet Ready, authorize it, or start execution. Adoption/Ready, authorization, and execution start remain separate governed EOS gates. Planning tasks #496–#501 do not authorize implementation.\n\n## Acceptance criteria\n\n- [ ] US-018 local governed-ID and canonical file references resolve against the complete source index.\n- [ ] US-019 unresolved, ambiguous, external, and noncanonical references remain explicit; no traversal-order winner is invented.\n- [ ] US-020 resolved references emit typed relation candidates carrying rule and source provenance.\n- [ ] `..`/root-escape references are rejected/diagnosed.\n- [ ] external URLs are never fetched during resolution.\n- [ ] ordering is deterministic under randomized parse/input ordering.\n\n## Out of scope\n\nsemantic graph materialization, network resolution, semantic inference from prose, package-manager/module resolution, native tool execution.\n\n## Validation\n\nGolden/property reference corpus covering valid/missing/duplicate IDs, relative paths, anchors, excluded targets, traversal attempts, external URLs, duplicate filenames, case ambiguity, and randomized input ordering.\n\n\n## Required Review Dimensions\n\n- scope conformance;\n- requirements and specification conformance;\n- architecture conformance;\n- acceptance criteria;\n- deterministic validation evidence;\n- security/reliability risk;\n- traceability completeness;\n- unresolved findings;\n- recommendation: ACCEPTED / ACCEPTED_WITH_FOLLOW_UP / REJECTED / BLOCKED.\n\nDo not impersonate final human authorization where the governance model reserves\nthat decision to the human.\n",
+  "document_id": "doc:.eos%2Fcontracts%2FWP-MVP-0006.review.md",
+  "generation": {
+    "deterministic": true,
+    "tool": "sync-machine-docs",
+    "version": "1.0.0"
+  },
+  "identifiers": [
+    "ADR-0003",
+    "ADR-0004",
+    "ADR-0005",
+    "FR-002",
+    "FR-003",
+    "FR-004",
+    "QR-001",
+    "QR-003"
+  ],
+  "links": [],
+  "metadata": {
+    "document_type": "project-source",
+    "normative": false,
+    "summary": "Review the target against all applicable accepted higher-authority artifacts.",
+    "title": "ChatGPT Review Contract — WP-MVP-0006"
+  },
+  "relations": [],
+  "schema": "machine/schemas/document.schema.json",
+  "schema_version": "1.0.0",
+  "sections": [
+    {
+      "identifiers": [],
+      "level": 1,
+      "line_end": 4,
+      "line_start": 1,
+      "section_id": "chatgpt-review-contract-wp-mvp-0006",
+      "text": "# ChatGPT Review Contract — WP-MVP-0006\n\nReview the target against all applicable accepted higher-authority artifacts.",
+      "title": "ChatGPT Review Contract — WP-MVP-0006"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 6,
+      "line_start": 5,
+      "section_id": "target",
+      "text": "## Target",
+      "title": "Target"
+    },
+    {
+      "identifiers": [],
+      "level": 1,
+      "line_end": 16,
+      "line_start": 7,
+      "section_id": "wp-mvp-0006-local-reference-resolution",
+      "text": "# WP-MVP-0006 — Local reference resolution\n\n**Status:** IN_REVIEW\n\n**Epic:** EPIC-003  \n**Feature:** F-003-04  \n**Program Increment:** PI-MVP-001  \n**Work Cycle:** WC-MVP-0002  \n**Product Goal:** PG-001",
+      "title": "WP-MVP-0006 — Local reference resolution"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 20,
+      "line_start": 17,
+      "section_id": "objective",
+      "text": "## Objective\n\nResolve local governed identifiers and canonical file references deterministically into provenance-rich typed relation candidates while preserving missing, ambiguous, external, and noncanonical targets explicitly.",
+      "title": "Objective"
+    },
+    {
+      "identifiers": [
+        "ADR-0003",
+        "ADR-0004",
+        "ADR-0005",
+        "FR-002",
+        "FR-003",
+        "FR-004",
+        "QR-001",
+        "QR-003"
+      ],
+      "level": 2,
+      "line_end": 28,
+      "line_start": 21,
+      "section_id": "governing-authority",
+      "text": "## Governing authority\n\n- FR-002, FR-003, FR-004; QR-001, QR-003\n- ADR-0003, ADR-0004\n- DATA-SOURCE-0001\n- TECH-INGEST-0001/0002/0003\n- ADR-0005 (Accepted)",
+      "title": "Governing authority"
+    },
+    {
+      "identifiers": [
+        "ADR-0005"
+      ],
+      "level": 2,
+      "line_end": 32,
+      "line_start": 29,
+      "section_id": "dependencies",
+      "text": "## Dependencies\n\nWP-MVP-0004 and WP-MVP-0005 provide parsed reference candidates; WP-MVP-0003 provides stable identity. Full source index must be available before deterministic resolution. WP-MVP-0003 through WP-MVP-0005 are CLOSED in the reconciled baseline, and ADR-0005 is Accepted. Resolving the historical prerequisite block does not make this packet Ready, authorize it, or start execution. Adoption/Ready, authorization, and execution start remain separate governed EOS gates. Planning tasks #496–#501 do not authorize implementation.",
+      "title": "Dependencies"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 41,
+      "line_start": 33,
+      "section_id": "acceptance-criteria",
+      "text": "## Acceptance criteria\n\n- [ ] US-018 local governed-ID and canonical file references resolve against the complete source index.\n- [ ] US-019 unresolved, ambiguous, external, and noncanonical references remain explicit; no traversal-order winner is invented.\n- [ ] US-020 resolved references emit typed relation candidates carrying rule and source provenance.\n- [ ] `..`/root-escape references are rejected/diagnosed.\n- [ ] external URLs are never fetched during resolution.\n- [ ] ordering is deterministic under randomized parse/input ordering.",
+      "title": "Acceptance criteria"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 45,
+      "line_start": 42,
+      "section_id": "out-of-scope",
+      "text": "## Out of scope\n\nsemantic graph materialization, network resolution, semantic inference from prose, package-manager/module resolution, native tool execution.",
+      "title": "Out of scope"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 50,
+      "line_start": 46,
+      "section_id": "validation",
+      "text": "## Validation\n\nGolden/property reference corpus covering valid/missing/duplicate IDs, relative paths, anchors, excluded targets, traversal attempts, external URLs, duplicate filenames, case ambiguity, and randomized input ordering.",
+      "title": "Validation"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 64,
+      "line_start": 51,
+      "section_id": "required-review-dimensions",
+      "text": "## Required Review Dimensions\n\n- scope conformance;\n- requirements and specification conformance;\n- architecture conformance;\n- acceptance criteria;\n- deterministic validation evidence;\n- security/reliability risk;\n- traceability completeness;\n- unresolved findings;\n- recommendation: ACCEPTED / ACCEPTED_WITH_FOLLOW_UP / REJECTED / BLOCKED.\n\nDo not impersonate final human authorization where the governance model reserves\nthat decision to the human.",
+      "title": "Required Review Dimensions"
+    }
+  ],
+  "source": {
+    "bytes": 2661,
+    "canonical": true,
+    "language": "markdown",
+    "lines": 64,
+    "media_type": "text/markdown",
+    "path": ".eos/contracts/WP-MVP-0006.review.md",
+    "sha256": "58f3f303db91d026dec8cd767362199c1711debe9bbadf833ceb42251f299576"
+  }
+}
