@@ -1,0 +1,89 @@
+{
+  "actual_changed_files": [
+    "crates/monad-core/src/discovery.rs",
+    "crates/monad-core/src/lib.rs",
+    "crates/monad-core/src/resolution.rs",
+    "crates/monad-core/tests/resolution.rs",
+    "machine/corpus.jsonl",
+    "machine/documents/crates/monad-core/src/discovery.rs.json",
+    "machine/documents/crates/monad-core/src/lib.rs.json",
+    "machine/documents/crates/monad-core/src/resolution.rs.json",
+    "machine/documents/crates/monad-core/tests/resolution.rs.json",
+    "machine/graph.json",
+    "machine/manifest.json"
+  ],
+  "checked": "2027-01-01T09:59:38Z",
+  "checks": {
+    "contract_valid": true,
+    "declared_diff_matches_actual": true,
+    "result_ingested": true,
+    "scope_passed": true
+  },
+  "contract": {
+    "canonical_governing_hash": "f06f1897c6a7ba73a1f6b7cb9fb6ddcb58f3cfd7d46ece414578b2e08328b50f",
+    "checks": [
+      {
+        "check": "contract_hash",
+        "detail": "expected=3058629004271d4311164e5b3e294a2a2d3e07a69a1c68d1d2e1ebf763a6bf9c calculated=3058629004271d4311164e5b3e294a2a2d3e07a69a1c68d1d2e1ebf763a6bf9c",
+        "passed": true
+      },
+      {
+        "check": "worktree_governing_inputs_unchanged",
+        "detail": "expected=f06f1897c6a7ba73a1f6b7cb9fb6ddcb58f3cfd7d46ece414578b2e08328b50f worktree=f06f1897c6a7ba73a1f6b7cb9fb6ddcb58f3cfd7d46ece414578b2e08328b50f",
+        "passed": true
+      },
+      {
+        "check": "canonical_governing_inputs_unchanged",
+        "detail": "expected=f06f1897c6a7ba73a1f6b7cb9fb6ddcb58f3cfd7d46ece414578b2e08328b50f canonical=f06f1897c6a7ba73a1f6b7cb9fb6ddcb58f3cfd7d46ece414578b2e08328b50f",
+        "passed": true
+      },
+      {
+        "check": "baseline_is_ancestor",
+        "detail": "baseline=cb9f2917fac34fe484af75bd1dbec15574f8c92a head=a52320b71af598f441f196e5e3206b2a72c9e9a7",
+        "passed": true
+      },
+      {
+        "check": "expected_branch",
+        "detail": "expected=wp/mvp-0006 actual=wp/mvp-0006",
+        "passed": true
+      }
+    ],
+    "execution_id": "EXEC-0011",
+    "passed": true,
+    "target": "WP-MVP-0006",
+    "worktree_governing_hash": "f06f1897c6a7ba73a1f6b7cb9fb6ddcb58f3cfd7d46ece414578b2e08328b50f"
+  },
+  "declared_changed_files": [
+    "crates/monad-core/src/discovery.rs",
+    "crates/monad-core/src/lib.rs",
+    "crates/monad-core/src/resolution.rs",
+    "crates/monad-core/tests/resolution.rs",
+    "machine/corpus.jsonl",
+    "machine/documents/crates/monad-core/src/discovery.rs.json",
+    "machine/documents/crates/monad-core/src/lib.rs.json",
+    "machine/documents/crates/monad-core/src/resolution.rs.json",
+    "machine/documents/crates/monad-core/tests/resolution.rs.json",
+    "machine/graph.json",
+    "machine/manifest.json"
+  ],
+  "environment_drift": {
+    "head_changed": true,
+    "lockfiles_changed": false,
+    "tool_changes": {}
+  },
+  "execution_id": "EXEC-0011",
+  "passed": true,
+  "scope": {
+    "directives": {
+      "allowed": [
+        "*",
+        "**/*"
+      ],
+      "allowed_governed": [],
+      "forbidden": []
+    },
+    "passed": true,
+    "violations": []
+  },
+  "target": "WP-MVP-0006"
+}

@@ -66,13 +66,18 @@
     "governing_hash": "f06f1897c6a7ba73a1f6b7cb9fb6ddcb58f3cfd7d46ece414578b2e08328b50f",
     "id": "EXEC-0011",
     "path": ".eos/executions/EXEC-0011.json",
-    "result_path": "",
-    "status": "RUNNING",
+    "result_path": ".eos/evidence/EXEC-0011-result.json",
+    "status": "CLOSED",
     "target": "WP-MVP-0006",
-    "updated": "2027-01-01T09:55:27Z",
+    "updated": "2027-01-01T09:59:38Z",
     "worktree": "/workspace/.monad-worktrees/wp-mvp-0006"
   },
-  "result": null,
+  "result": {
+    "agent_status": "completed",
+    "ingested": "2027-01-01T09:59:38Z",
+    "path": ".eos/evidence/EXEC-0011-result.json",
+    "scope_passed": true
+  },
   "schema_version": "1.0.0",
   "scope": {
     "allowed": [
