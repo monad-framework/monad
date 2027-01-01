@@ -1,0 +1,73 @@
+{
+  "command": "builtin:execution-acceptance",
+  "covers": [],
+  "created": "2027-01-01T13:15:27Z",
+  "details": {
+    "criteria": [
+      {
+        "criterion": "US-021",
+        "evidence": "Tests verify stable source, document and governed identifier roles using actual parser output.",
+        "status": "passed"
+      },
+      {
+        "criterion": "US-022",
+        "evidence": "Definition, declaration and document references expose typed endpoints. YAML resolves to a source, Markdown to a document.",
+        "status": "passed"
+      },
+      {
+        "criterion": "US-023",
+        "evidence": "Tests verify referring identity, lexical keys, spans, same-document anchors and distinct sources. Six uncertain and rejected outcomes yield no edge.",
+        "status": "passed"
+      },
+      {
+        "criterion": "Failure evidence",
+        "evidence": "Invalid assertions retain referring source and span. Raw text and rule are retained in validated reference evidence.",
+        "status": "passed"
+      },
+      {
+        "criterion": "Determinism and safety",
+        "evidence": "Rotated inputs with reversed ambiguous targets yield equal ordered relations. No runtime I/O or new dependencies.",
+        "status": "passed"
+      },
+      {
+        "criterion": "Documentation and synchronization",
+        "evidence": "Module documentation explains local boundaries. Machine companions generated and checked alongside implementation.",
+        "status": "passed"
+      }
+    ],
+    "failed": []
+  },
+  "environment": {
+    "bash": "GNU bash, version 5.2.37(1)-release (x86_64-pc-linux-gnu)",
+    "bun": "",
+    "cargo": "cargo 1.95.0 (f2d3ce0bd 2026-03-21)",
+    "git": "git version 2.56.1",
+    "go": "Go: Unknown option: version",
+    "hostname": "12e27e5c41e9",
+    "lockfiles": {
+      "Cargo.lock": "e09bc02c0f75aa61e64518f5528f325e7ba8cd11c1933b5e33f71a4e0e9c7496",
+      "apps/workbench/bun.lock": "68c6e57e6b603a5dbabd7610808e522206ea715018a70176f24727b7d2382405"
+    },
+    "machine": "x86_64",
+    "node": "v24.22.3",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "rustc": "rustc 1.95.0 (59807616e 2026-04-14)"
+  },
+  "environment_hash": "6b2b77ae2f9214f829f26c208020756f4f91d4cc431035d75e53f65f74476ebe",
+  "execution": "EXEC-0012",
+  "exit_code": 0,
+  "id": "EVID-0585",
+  "kind": "acceptance",
+  "output": "[\n  {\n    \"criterion\": \"US-021\",\n    \"evidence\": \"Tests verify stable source, document and governed identifier roles using actual parser output.\",\n    \"status\": \"passed\"\n  },\n  {\n    \"criterion\": \"US-022\",\n    \"evidence\": \"Definition, declaration and document references expose typed endpoints. YAML resolves to a source, Markdown to a document.\",\n    \"status\": \"passed\"\n  },\n  {\n    \"criterion\": \"US-023\",\n    \"evidence\": \"Tests verify referring identity, lexical keys, spans, same-document anchors and distinct sources. Six uncertain and rejected outcomes yield no edge.\",\n    \"status\": \"passed\"\n  },\n  {\n    \"criterion\": \"Failure evidence\",\n    \"evidence\": \"Invalid assertions retain referring source and span. Raw text and rule are retained in validated reference evidence.\",\n    \"status\": \"passed\"\n  },\n  {\n    \"criterion\": \"Determinism and safety\",\n    \"evidence\": \"Rotated inputs with reversed ambiguous targets yield equal ordered relations. No runtime I/O or new dependencies.\",\n    \"status\": \"passed\"\n  },\n  {\n    \"criterion\": \"Documentation and synchronization\",\n    \"evidence\": \"Module documentation explains local boundaries. Machine companions generated and checked alongside implementation.\",\n    \"status\": \"passed\"\n  }\n]",
+  "output_hash": "ae8c8942059fd93c7ebaad20adc12cca6d1dc88416bbbd4450bc557e5be6d3c8",
+  "producer": {
+    "actor": "agent",
+    "commit": "fff1281c8283fae512cc9643da6b1b4f2f93ec5f"
+  },
+  "profile": "wp",
+  "result": "PASSED",
+  "source_hash": "scope-v2:3eb6511382e6cda118cc47e2bcfe5d6b71f16a215b391bc580e12c68f5da8de4",
+  "target": "WP-MVP-0007",
+  "validator": "execution-acceptance"
+}

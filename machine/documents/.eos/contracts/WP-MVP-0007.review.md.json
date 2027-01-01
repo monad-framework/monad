@@ -1,0 +1,126 @@
+{
+  "content": "# ChatGPT Review Contract — WP-MVP-0007\n\nReview the target against all applicable accepted higher-authority artifacts.\n\n## Target\n\n# WP-MVP-0007 — Semantic graph ontology\n\n**Status:** IN_REVIEW\n**Epic:** EPIC-004\n**Feature:** F-004-01\n**Program Increment:** PI-MVP-001\n**Work Cycle:** WC-MVP-0003\n**Product Goal:** PG-001\n\n## Objective and authority\n\nDefine the in-memory vocabulary and local validity rules for MVP-C03 under FR-003 and QR-001. Follow product/backlog/MVP-BACKLOG.md, product/MVP-RELEASE-1.md, product/product-requirements.md and architecture/overview.md. ADR-0001 and ADR-0005 place this pure model in monad-core. ADR-0003, ADR-0004, DATA-SOURCE-0001 and TECH-INGEST-0003 govern identities, ingestion, resolution and source evidence. No additional ADR or external schema is required for this local vocabulary. It does not publish stable identifiers or a wire format.\n\n## Dependencies and scope\n\nUse the accepted outputs of WP-MVP-0003 through WP-MVP-0006. Require the semantic graph cycle and a distinct execution contract before implementation. Limit changes to crates/monad-core/src/ontology.rs, its module export in crates/monad-core/src/lib.rs, crates/monad-core/tests/ontology.rs and synchronized machine companions.\n\n## Acceptance criteria\n\n- [ ] US-021 distinguish source, parsed document and namespaced identifier nodes using existing stable identity types.\n- [ ] US-022 distinguish source-to-document definition, document-to-identifier declaration and document references. Preserve the original rule and resolution, including targets without a parsed document.\n- [ ] US-023 enforce local endpoint roles, identity consistency, nonempty keys, valid source ranges, same-document anchors and genuine ambiguity. Never turn uncertain outcomes into resolved edges.\n- [ ] Verify invalid and boundary inputs with typed, source-located failures. Preserve raw reference, range, source and rule for inspection.\n- [ ] Equivalent inputs yield equal ordered facts under permutations. Exercise real parser and resolver output and verify no new high-risk behavior.\n- [ ] Document invariants and synchronize deterministic machine projections.\n\n## Exclusions and compatibility\n\nNo graph assembly, global duplicate policy, graph-wide integrity traversal, new provenance subsystem, KIR serialization, persistence, CLI, inference, network, native execution or dependencies. WP-MVP-0008 and WP-MVP-0009 remain separate. Reuse existing identity values without changing their encoding.\n\n## Validation\n\nRun cargo test --locked -p monad-core --test ontology, cargo test --workspace --locked, cargo fmt --all -- --check and cargo clippy --locked -p monad-core --all-targets -- -D warnings -A clippy::large_enum_variant. Check python3 tools/eos/trace_integrity.py, python3 scripts/sync-machine-docs.py --check and scripts/eos verify --strict after integration. Record completion evidence in the execution result and packet review.\n\n\n## Required Review Dimensions\n\n- scope conformance;\n- requirements and specification conformance;\n- architecture conformance;\n- acceptance criteria;\n- deterministic validation evidence;\n- security/reliability risk;\n- traceability completeness;\n- unresolved findings;\n- recommendation: ACCEPTED / ACCEPTED_WITH_FOLLOW_UP / REJECTED / BLOCKED.\n\nDo not impersonate final human authorization where the governance model reserves\nthat decision to the human.\n",
+  "document_id": "doc:.eos%2Fcontracts%2FWP-MVP-0007.review.md",
+  "generation": {
+    "deterministic": true,
+    "tool": "sync-machine-docs",
+    "version": "1.0.0"
+  },
+  "identifiers": [
+    "ADR-0001",
+    "ADR-0003",
+    "ADR-0004",
+    "ADR-0005",
+    "FR-003",
+    "QR-001"
+  ],
+  "links": [],
+  "metadata": {
+    "document_type": "project-source",
+    "normative": false,
+    "summary": "Review the target against all applicable accepted higher-authority artifacts.",
+    "title": "ChatGPT Review Contract — WP-MVP-0007"
+  },
+  "relations": [],
+  "schema": "machine/schemas/document.schema.json",
+  "schema_version": "1.0.0",
+  "sections": [
+    {
+      "identifiers": [],
+      "level": 1,
+      "line_end": 4,
+      "line_start": 1,
+      "section_id": "chatgpt-review-contract-wp-mvp-0007",
+      "text": "# ChatGPT Review Contract — WP-MVP-0007\n\nReview the target against all applicable accepted higher-authority artifacts.",
+      "title": "ChatGPT Review Contract — WP-MVP-0007"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 6,
+      "line_start": 5,
+      "section_id": "target",
+      "text": "## Target",
+      "title": "Target"
+    },
+    {
+      "identifiers": [],
+      "level": 1,
+      "line_end": 15,
+      "line_start": 7,
+      "section_id": "wp-mvp-0007-semantic-graph-ontology",
+      "text": "# WP-MVP-0007 — Semantic graph ontology\n\n**Status:** IN_REVIEW\n**Epic:** EPIC-004\n**Feature:** F-004-01\n**Program Increment:** PI-MVP-001\n**Work Cycle:** WC-MVP-0003\n**Product Goal:** PG-001",
+      "title": "WP-MVP-0007 — Semantic graph ontology"
+    },
+    {
+      "identifiers": [
+        "ADR-0001",
+        "ADR-0003",
+        "ADR-0004",
+        "ADR-0005",
+        "FR-003",
+        "QR-001"
+      ],
+      "level": 2,
+      "line_end": 19,
+      "line_start": 16,
+      "section_id": "objective-and-authority",
+      "text": "## Objective and authority\n\nDefine the in-memory vocabulary and local validity rules for MVP-C03 under FR-003 and QR-001. Follow product/backlog/MVP-BACKLOG.md, product/MVP-RELEASE-1.md, product/product-requirements.md and architecture/overview.md. ADR-0001 and ADR-0005 place this pure model in monad-core. ADR-0003, ADR-0004, DATA-SOURCE-0001 and TECH-INGEST-0003 govern identities, ingestion, resolution and source evidence. No additional ADR or external schema is required for this local vocabulary. It does not publish stable identifiers or a wire format.",
+      "title": "Objective and authority"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 23,
+      "line_start": 20,
+      "section_id": "dependencies-and-scope",
+      "text": "## Dependencies and scope\n\nUse the accepted outputs of WP-MVP-0003 through WP-MVP-0006. Require the semantic graph cycle and a distinct execution contract before implementation. Limit changes to crates/monad-core/src/ontology.rs, its module export in crates/monad-core/src/lib.rs, crates/monad-core/tests/ontology.rs and synchronized machine companions.",
+      "title": "Dependencies and scope"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 32,
+      "line_start": 24,
+      "section_id": "acceptance-criteria",
+      "text": "## Acceptance criteria\n\n- [ ] US-021 distinguish source, parsed document and namespaced identifier nodes using existing stable identity types.\n- [ ] US-022 distinguish source-to-document definition, document-to-identifier declaration and document references. Preserve the original rule and resolution, including targets without a parsed document.\n- [ ] US-023 enforce local endpoint roles, identity consistency, nonempty keys, valid source ranges, same-document anchors and genuine ambiguity. Never turn uncertain outcomes into resolved edges.\n- [ ] Verify invalid and boundary inputs with typed, source-located failures. Preserve raw reference, range, source and rule for inspection.\n- [ ] Equivalent inputs yield equal ordered facts under permutations. Exercise real parser and resolver output and verify no new high-risk behavior.\n- [ ] Document invariants and synchronize deterministic machine projections.",
+      "title": "Acceptance criteria"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 36,
+      "line_start": 33,
+      "section_id": "exclusions-and-compatibility",
+      "text": "## Exclusions and compatibility\n\nNo graph assembly, global duplicate policy, graph-wide integrity traversal, new provenance subsystem, KIR serialization, persistence, CLI, inference, network, native execution or dependencies. WP-MVP-0008 and WP-MVP-0009 remain separate. Reuse existing identity values without changing their encoding.",
+      "title": "Exclusions and compatibility"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 41,
+      "line_start": 37,
+      "section_id": "validation",
+      "text": "## Validation\n\nRun cargo test --locked -p monad-core --test ontology, cargo test --workspace --locked, cargo fmt --all -- --check and cargo clippy --locked -p monad-core --all-targets -- -D warnings -A clippy::large_enum_variant. Check python3 tools/eos/trace_integrity.py, python3 scripts/sync-machine-docs.py --check and scripts/eos verify --strict after integration. Record completion evidence in the execution result and packet review.",
+      "title": "Validation"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 55,
+      "line_start": 42,
+      "section_id": "required-review-dimensions",
+      "text": "## Required Review Dimensions\n\n- scope conformance;\n- requirements and specification conformance;\n- architecture conformance;\n- acceptance criteria;\n- deterministic validation evidence;\n- security/reliability risk;\n- traceability completeness;\n- unresolved findings;\n- recommendation: ACCEPTED / ACCEPTED_WITH_FOLLOW_UP / REJECTED / BLOCKED.\n\nDo not impersonate final human authorization where the governance model reserves\nthat decision to the human.",
+      "title": "Required Review Dimensions"
+    }
+  ],
+  "source": {
+    "bytes": 3386,
+    "canonical": true,
+    "language": "markdown",
+    "lines": 55,
+    "media_type": "text/markdown",
+    "path": ".eos/contracts/WP-MVP-0007.review.md",
+    "sha256": "a138ff0648e3ef72c6182c7723736b51bd71cc3ef53af27f010366392f47b0fa"
+  }
+}

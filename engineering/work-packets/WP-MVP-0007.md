@@ -1,6 +1,6 @@
 # WP-MVP-0007 — Semantic graph ontology
 
-**Status:** IN_PROGRESS
+**Status:** IN_REVIEW
 **Epic:** EPIC-004
 **Feature:** F-004-01
 **Program Increment:** PI-MVP-001
