@@ -3531,6 +3531,21 @@
       "type": "declares"
     },
     {
+      "source": "doc:crates%2Fmonad-core%2Ftests%2Fresolution.rs",
+      "target": "identifier:ADR-0001",
+      "type": "declares"
+    },
+    {
+      "source": "doc:crates%2Fmonad-core%2Ftests%2Fresolution.rs",
+      "target": "identifier:ADR-0002",
+      "type": "declares"
+    },
+    {
+      "source": "doc:crates%2Fmonad-core%2Ftests%2Fresolution.rs",
+      "target": "identifier:ADR-9999",
+      "type": "declares"
+    },
+    {
       "source": "doc:engineering%2Fchanges%2FCR-0001.md",
       "target": "identifier:ADR-0001",
       "type": "declares"
@@ -19844,10 +19859,26 @@
     },
     {
       "document_type": "project-source",
+      "id": "doc:crates%2Fmonad-core%2Fsrc%2Fresolution.rs",
+      "normative": false,
+      "source_path": "crates/monad-core/src/resolution.rs",
+      "title": "Resolution",
+      "type": "document"
+    },
+    {
+      "document_type": "project-source",
       "id": "doc:crates%2Fmonad-core%2Fsrc%2Fworkspace.rs",
       "normative": false,
       "source_path": "crates/monad-core/src/workspace.rs",
       "title": "Workspace",
+      "type": "document"
+    },
+    {
+      "document_type": "project-source",
+      "id": "doc:crates%2Fmonad-core%2Ftests%2Fresolution.rs",
+      "normative": false,
+      "source_path": "crates/monad-core/tests/resolution.rs",
+      "title": "Resolution",
       "type": "document"
     },
     {
@@ -27459,5 +27490,5 @@
     }
   ],
   "schema_version": "1.0.0",
-  "source_tree_sha256": "a337af32069622832c5baaaed8b0802ba6d8a878a1450407d9584a8eb3507cb3"
+  "source_tree_sha256": "28ea76a733d11f63dd2aed17b581675f94edece85128371a258ecb455ba54b4a"
 }
