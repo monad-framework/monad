@@ -1,0 +1,39 @@
+{
+  "command": "eos-core:verify --strict",
+  "covers": [],
+  "created": "2027-01-01T10:12:38Z",
+  "details": {},
+  "environment": {
+    "bash": "GNU bash, version 5.2.37(1)-release (x86_64-pc-linux-gnu)",
+    "bun": "",
+    "cargo": "cargo 1.95.0 (f2d3ce0bd 2026-03-21)",
+    "git": "git version 2.56.1",
+    "go": "Go: Unknown option: version",
+    "hostname": "12e27e5c41e9",
+    "lockfiles": {
+      "Cargo.lock": "e09bc02c0f75aa61e64518f5528f325e7ba8cd11c1933b5e33f71a4e0e9c7496",
+      "apps/workbench/bun.lock": "68c6e57e6b603a5dbabd7610808e522206ea715018a70176f24727b7d2382405"
+    },
+    "machine": "x86_64",
+    "node": "v24.22.3",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "rustc": "rustc 1.95.0 (59807616e 2026-04-14)"
+  },
+  "environment_hash": "6b2b77ae2f9214f829f26c208020756f4f91d4cc431035d75e53f65f74476ebe",
+  "execution": "EXEC-0010",
+  "exit_code": 0,
+  "id": "EVID-0541",
+  "kind": "integrity",
+  "output": "registered artifacts: 583\nevents: 1797\noverrides: 0\ntrace edges: 1303\nprogram increments: 2\nwork cycles: 3\nwork packets: 7\nopen stale records: 0\ntrace coverage: 66.7%\nwarnings:\n  WARN registered Markdown artifact has no EOS front matter: governance/terminology.md\n  WARN registered Markdown artifact has no EOS front matter: vision/problem-statement.md\n  WARN registered Markdown artifact has no EOS front matter: vision/product-vision.md\n  WARN registered Markdown artifact has no EOS front matter: vision/principles.md\n  WARN registered Markdown artifact has no EOS front matter: vision/goals.md\n  WARN registered Markdown artifact has no EOS front matter: vision/non-goals.md\n  WARN registered Markdown artifact has no EOS front matter: product/personas.md\n  WARN registered Markdown artifact has no EOS front matter: product/use-cases.md\n  WARN registered Markdown artifact has no EOS front matter: product/user-journeys.md\n  WARN registered Markdown artifact has no EOS front matter: product/capabilities.md\n  WARN registered Markdown artifact has no EOS front matter: product/product-requirements.md\n  WARN registered Markdown artifact has no EOS front matter: product/constraints.md\n  WARN registered Markdown artifact has no EOS front matter: architecture/quality-attributes.md\n  WARN registered Markdown artifact has no EOS front matter: architecture/context.md\n  WARN registered Markdown artifact has no EOS front matter: architecture/system-boundaries.md\n  WARN registered Markdown artifact has no EOS front matter: research/questions.md\n  WARN registered Markdown artifact has no EOS front matter: architecture/overview.md\n  WARN registered Markdown artifact has no EOS front matter: engineering/increments/PI-001.md\n  WARN registered Markdown artifact has no EOS front matter: engineering/work-cycles/WC-0001.md\n  WARN registered Markdown artifact has no EOS front matter: engineering/work-packets/WP-0001.md\nRESULT: PASS\n",
+  "output_hash": "ef2121918bec536316f06b2fb0fbae5e5eff0a12a5e4747df673ed8e2347edbe",
+  "producer": {
+    "actor": "agent",
+    "commit": "25bbfbd6116e6e0c09c3c7fa4fea8c36f15b1987"
+  },
+  "profile": "wp",
+  "result": "PASSED",
+  "source_hash": "scope-v2:7e90c119a111a4315f270641a14854c9eddc0f3f8c728ab21ab1db030c90f341",
+  "target": "WP-MVP-0005",
+  "validator": "eos-integrity"
+}

@@ -1,0 +1,67 @@
+{
+  "content": "---\nartifact_id: \"EVID-0544\"\ntitle: \"Verification Evidence EVID-0544\"\ntype: \"verification-evidence\"\nversion: \"1.0.0\"\nstatus: \"VALIDATED\"\nauthority: \"evidence-authoritative\"\ncreated: \"2027-01-01\"\nupdated: \"2027-01-01\"\n---\n\n# EVID-0544 — Verification Evidence\n\n- Target: WP-MVP-0006\n- Execution: EXEC-0011\n- Profile: wp\n- Validator: eos-integrity\n- Kind: integrity\n- Result: PASSED\n- Exit code: 0\n- Source fingerprint: `scope-v2:424b10d07e7b4b91c43e20991a2ecd9f7e010a17ab359c844ca53d4603d65f0f`\n- Environment fingerprint: `6b2b77ae2f9214f829f26c208020756f4f91d4cc431035d75e53f65f74476ebe`\n- Machine evidence: `.eos/evidence/EVID-0544.json`\n- Machine evidence SHA-256: `c98f344d5fd0d68e24c69b57de432db2011f1766a26e7db38721bd9785173163`\n- Covers: (not explicitly mapped)\n\n## Command\n\n`eos-core:verify --strict`\n\n## Output Digest\n\n`b24809c45665ddf68151cc4c7fb0030aae845e10926dc99047dfea3f9df4e6ea`\n\nThe full bounded output and structured details are retained in the machine evidence artifact.\n",
+  "document_id": "doc:engineering%2Fevidence%2FEVID-0544.md",
+  "generation": {
+    "deterministic": true,
+    "tool": "sync-machine-docs",
+    "version": "1.0.0"
+  },
+  "identifiers": [],
+  "links": [],
+  "metadata": {
+    "document_type": "engineering-control",
+    "normative": true,
+    "summary": "--- artifactid: \"EVID-0544\" title: \"Verification Evidence EVID-0544\" type: \"verification-evidence\" version: \"1.0.0\" status: \"VALIDATED\" authority: \"evidence-authoritative\" created: \"2027-01-01\" updated: \"2027-01-01\" ---",
+    "title": "EVID-0544 — Verification Evidence"
+  },
+  "relations": [],
+  "schema": "machine/schemas/document.schema.json",
+  "schema_version": "1.0.0",
+  "sections": [
+    {
+      "identifiers": [],
+      "level": 0,
+      "line_end": 11,
+      "line_start": 1,
+      "section_id": "preamble",
+      "text": "---\nartifact_id: \"EVID-0544\"\ntitle: \"Verification Evidence EVID-0544\"\ntype: \"verification-evidence\"\nversion: \"1.0.0\"\nstatus: \"VALIDATED\"\nauthority: \"evidence-authoritative\"\ncreated: \"2027-01-01\"\nupdated: \"2027-01-01\"\n---",
+      "title": "Preamble"
+    },
+    {
+      "identifiers": [],
+      "level": 1,
+      "line_end": 26,
+      "line_start": 12,
+      "section_id": "evid-0544-verification-evidence",
+      "text": "# EVID-0544 — Verification Evidence\n\n- Target: WP-MVP-0006\n- Execution: EXEC-0011\n- Profile: wp\n- Validator: eos-integrity\n- Kind: integrity\n- Result: PASSED\n- Exit code: 0\n- Source fingerprint: `scope-v2:424b10d07e7b4b91c43e20991a2ecd9f7e010a17ab359c844ca53d4603d65f0f`\n- Environment fingerprint: `6b2b77ae2f9214f829f26c208020756f4f91d4cc431035d75e53f65f74476ebe`\n- Machine evidence: `.eos/evidence/EVID-0544.json`\n- Machine evidence SHA-256: `c98f344d5fd0d68e24c69b57de432db2011f1766a26e7db38721bd9785173163`\n- Covers: (not explicitly mapped)",
+      "title": "EVID-0544 — Verification Evidence"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 30,
+      "line_start": 27,
+      "section_id": "command",
+      "text": "## Command\n\n`eos-core:verify --strict`",
+      "title": "Command"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 35,
+      "line_start": 31,
+      "section_id": "output-digest",
+      "text": "## Output Digest\n\n`b24809c45665ddf68151cc4c7fb0030aae845e10926dc99047dfea3f9df4e6ea`\n\nThe full bounded output and structured details are retained in the machine evidence artifact.",
+      "title": "Output Digest"
+    }
+  ],
+  "source": {
+    "bytes": 990,
+    "canonical": true,
+    "language": "markdown",
+    "lines": 35,
+    "media_type": "text/markdown",
+    "path": "engineering/evidence/EVID-0544.md",
+    "sha256": "58d5794370de0bdf29674139a947df9b1e5787a7a3172bcb6be69b63eee3daf6"
+  }
+}

@@ -3,7 +3,7 @@ artifact_id: "REV-WP-MVP-0006"
 title: "WP-MVP-0006 Engineering Review"
 type: "review"
 version: "0.1.0"
-status: "In Review"
+status: "Accepted"
 authority: "review-authoritative"
 created: "2027-01-01"
 updated: "2027-01-01"
@@ -11,7 +11,7 @@ updated: "2027-01-01"
 
 # WP-MVP-0006 — Engineering Review
 
-**Decision:** PENDING
+**Decision:** ACCEPTED
 
 ## Target
 
@@ -88,7 +88,7 @@ Authorization #506, START #507, execution contract #508, verified result #509 an
 
 ## Blocking Findings
 
-No blocking technical finding identified. The formal decision remains pending. The packet checklist remains open for acceptance.
+No blocking technical finding identified. Thomas Carter formally accepted the packet and authorized governed closure on 2027-01-01.
 
 ## Non-Blocking Findings
 
@@ -96,4 +96,4 @@ Fragment resolution identifies the containing document and preserves the fragmen
 
 ## Decision
 
-Technical recommendation from Codex is ACCEPTED. The reviewer retains the decision. No closure or subsequent packet is authorized by this recommendation.
+Thomas Carter formally accepted WP-MVP-0006 and authorized closure on 2027-01-01. The scope of acceptance is the implementation merged in #510 and reviewed in #511.
