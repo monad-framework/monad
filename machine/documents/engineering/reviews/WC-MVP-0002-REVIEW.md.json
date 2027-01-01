@@ -1,0 +1,109 @@
+{
+  "content": "---\nartifact_id: \"REV-WC-MVP-0002\"\ntitle: \"WC-MVP-0002 Engineering Review\"\ntype: \"review\"\nversion: \"0.1.0\"\nstatus: \"Accepted\"\nauthority: \"review-authoritative\"\ncreated: \"2027-01-01\"\nupdated: \"2027-01-01\"\n---\n\n# WC-MVP-0002 — Engineering Review\n\n**Decision:** ACCEPTED\n\n## Target\n\n- Artifact: `engineering/work-cycles/WC-MVP-0002.md`\n- State at review start: ACTIVE\n- Review generated: 2027-01-01T10:14:26Z\n- Git HEAD: ff3ef0aab5c7a61d5e47a9ec0ff2b64226e837ed\n\n## Deterministic Verification\n\n**Result:** PASS\n\n```text\nregistered artifacts: 589\nevents: 1815\noverrides: 0\ntrace edges: 1315\nprogram increments: 2\nwork cycles: 3\nwork packets: 7\nopen stale records: 0\ntrace coverage: 66.7%\nwarnings:\n  WARN registered Markdown artifact has no EOS front matter: governance/terminology.md\n  WARN registered Markdown artifact has no EOS front matter: vision/problem-statement.md\n  WARN registered Markdown artifact has no EOS front matter: vision/product-vision.md\n  WARN registered Markdown artifact has no EOS front matter: vision/principles.md\n  WARN registered Markdown artifact has no EOS front matter: vision/goals.md\n  WARN registered Markdown artifact has no EOS front matter: vision/non-goals.md\n  WARN registered Markdown artifact has no EOS front matter: product/personas.md\n  WARN registered Markdown artifact has no EOS front matter: product/use-cases.md\n  WARN registered Markdown artifact has no EOS front matter: product/user-journeys.md\n  WARN registered Markdown artifact has no EOS front matter: product/capabilities.md\n  WARN registered Markdown artifact has no EOS front matter: product/product-requirements.md\n  WARN registered Markdown artifact has no EOS front matter: product/constraints.md\n  WARN registered Markdown artifact has no EOS front matter: architecture/quality-attributes.md\n  WARN registered Markdown artifact has no EOS front matter: architecture/context.md\n  WARN registered Markdown artifact has no EOS front matter: architecture/system-boundaries.md\n  WARN registered Markdown artifact has no EOS front matter: research/questions.md\n  WARN registered Markdown artifact has no EOS front matter: architecture/overview.md\n  WARN registered Markdown artifact has no EOS front matter: engineering/increments/PI-001.md\n  WARN registered Markdown artifact has no EOS front matter: engineering/work-cycles/WC-0001.md\n  WARN registered Markdown artifact has no EOS front matter: engineering/work-packets/WP-0001.md\nRESULT: PASS\n```\n\n## Sprint goal and scope\n\nAchieved. WP-MVP-0004, WP-MVP-0005 and WP-MVP-0006 are CLOSED with accepted reviews. The cycle delivered canonical Markdown and configuration parsing and local reference resolution. The graph remains a separate cycle.\n\n## Architecture and evidence\n\nThe Rust core implements TECH-INGEST-0001 through TECH-INGEST-0003 on the stable identity boundary. The 167 locked workspace tests on the closure branch passed. Markdown tests cover exact Unicode spans, malformed metadata, inert code and comments. Configuration tests cover deterministic serialization, invalid input and inert commands, interpolation and network references. The resolver integration fixture removes its filesystem before lookup and exercises collisions, exclusions, root escape and 128 permutations. See the packet reviews and EVID-0538 through EVID-0546 for the refreshed profiles. Optional validators that skipped are not counted as tests.\n\n## Findings and retrospective\n\nNo blocking finding. References preserve uncertainty and document fragments without claiming heading existence. The first resolver run exposed fifteen stale predecessor evidence bindings. For each subsequent integration, compare the prior validator and execution bindings before refreshing evidence, then verify the integrated tree with strict EOSV before publication.\n\n## Disposition\n\nCodex technical cycle review under the instruction to proceed through the prerequisites for WP-MVP-0007. This records the delivered cycle goal without granting implementation authority to any child of the following cycle.\n",
+  "document_id": "doc:engineering%2Freviews%2FWC-MVP-0002-REVIEW.md",
+  "generation": {
+    "deterministic": true,
+    "tool": "sync-machine-docs",
+    "version": "1.0.0"
+  },
+  "identifiers": [
+    "WC-0001",
+    "WP-0001"
+  ],
+  "links": [],
+  "metadata": {
+    "document_type": "engineering-control",
+    "normative": true,
+    "summary": "--- artifactid: \"REV-WC-MVP-0002\" title: \"WC-MVP-0002 Engineering Review\" type: \"review\" version: \"0.1.0\" status: \"Accepted\" authority: \"review-authoritative\" created: \"2027-01-01\" updated: \"2027-01-01\" ---",
+    "title": "WC-MVP-0002 — Engineering Review"
+  },
+  "relations": [],
+  "schema": "machine/schemas/document.schema.json",
+  "schema_version": "1.0.0",
+  "sections": [
+    {
+      "identifiers": [],
+      "level": 0,
+      "line_end": 11,
+      "line_start": 1,
+      "section_id": "preamble",
+      "text": "---\nartifact_id: \"REV-WC-MVP-0002\"\ntitle: \"WC-MVP-0002 Engineering Review\"\ntype: \"review\"\nversion: \"0.1.0\"\nstatus: \"Accepted\"\nauthority: \"review-authoritative\"\ncreated: \"2027-01-01\"\nupdated: \"2027-01-01\"\n---",
+      "title": "Preamble"
+    },
+    {
+      "identifiers": [],
+      "level": 1,
+      "line_end": 15,
+      "line_start": 12,
+      "section_id": "wc-mvp-0002-engineering-review",
+      "text": "# WC-MVP-0002 — Engineering Review\n\n**Decision:** ACCEPTED",
+      "title": "WC-MVP-0002 — Engineering Review"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 22,
+      "line_start": 16,
+      "section_id": "target",
+      "text": "## Target\n\n- Artifact: `engineering/work-cycles/WC-MVP-0002.md`\n- State at review start: ACTIVE\n- Review generated: 2027-01-01T10:14:26Z\n- Git HEAD: ff3ef0aab5c7a61d5e47a9ec0ff2b64226e837ed",
+      "title": "Target"
+    },
+    {
+      "identifiers": [
+        "WC-0001",
+        "WP-0001"
+      ],
+      "level": 2,
+      "line_end": 60,
+      "line_start": 23,
+      "section_id": "deterministic-verification",
+      "text": "## Deterministic Verification\n\n**Result:** PASS\n\n```text\nregistered artifacts: 589\nevents: 1815\noverrides: 0\ntrace edges: 1315\nprogram increments: 2\nwork cycles: 3\nwork packets: 7\nopen stale records: 0\ntrace coverage: 66.7%\nwarnings:\n  WARN registered Markdown artifact has no EOS front matter: governance/terminology.md\n  WARN registered Markdown artifact has no EOS front matter: vision/problem-statement.md\n  WARN registered Markdown artifact has no EOS front matter: vision/product-vision.md\n  WARN registered Markdown artifact has no EOS front matter: vision/principles.md\n  WARN registered Markdown artifact has no EOS front matter: vision/goals.md\n  WARN registered Markdown artifact has no EOS front matter: vision/non-goals.md\n  WARN registered Markdown artifact has no EOS front matter: product/personas.md\n  WARN registered Markdown artifact has no EOS front matter: product/use-cases.md\n  WARN registered Markdown artifact has no EOS front matter: product/user-journeys.md\n  WARN registered Markdown artifact has no EOS front matter: product/capabilities.md\n  WARN registered Markdown artifact has no EOS front matter: product/product-requirements.md\n  WARN registered Markdown artifact has no EOS front matter: product/constraints.md\n  WARN registered Markdown artifact has no EOS front matter: architecture/quality-attributes.md\n  WARN registered Markdown artifact has no EOS front matter: architecture/context.md\n  WARN registered Markdown artifact has no EOS front matter: architecture/system-boundaries.md\n  WARN registered Markdown artifact has no EOS front matter: research/questions.md\n  WARN registered Markdown artifact has no EOS front matter: architecture/overview.md\n  WARN registered Markdown artifact has no EOS front matter: engineering/increments/PI-001.md\n  WARN registered Markdown artifact has no EOS front matter: engineering/work-cycles/WC-0001.md\n  WARN registered Markdown artifact has no EOS front matter: engineering/work-packets/WP-0001.md\nRESULT: PASS\n```",
+      "title": "Deterministic Verification"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 64,
+      "line_start": 61,
+      "section_id": "sprint-goal-and-scope",
+      "text": "## Sprint goal and scope\n\nAchieved. WP-MVP-0004, WP-MVP-0005 and WP-MVP-0006 are CLOSED with accepted reviews. The cycle delivered canonical Markdown and configuration parsing and local reference resolution. The graph remains a separate cycle.",
+      "title": "Sprint goal and scope"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 68,
+      "line_start": 65,
+      "section_id": "architecture-and-evidence",
+      "text": "## Architecture and evidence\n\nThe Rust core implements TECH-INGEST-0001 through TECH-INGEST-0003 on the stable identity boundary. The 167 locked workspace tests on the closure branch passed. Markdown tests cover exact Unicode spans, malformed metadata, inert code and comments. Configuration tests cover deterministic serialization, invalid input and inert commands, interpolation and network references. The resolver integration fixture removes its filesystem before lookup and exercises collisions, exclusions, root escape and 128 permutations. See the packet reviews and EVID-0538 through EVID-0546 for the refreshed profiles. Optional validators that skipped are not counted as tests.",
+      "title": "Architecture and evidence"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 72,
+      "line_start": 69,
+      "section_id": "findings-and-retrospective",
+      "text": "## Findings and retrospective\n\nNo blocking finding. References preserve uncertainty and document fragments without claiming heading existence. The first resolver run exposed fifteen stale predecessor evidence bindings. For each subsequent integration, compare the prior validator and execution bindings before refreshing evidence, then verify the integrated tree with strict EOSV before publication.",
+      "title": "Findings and retrospective"
+    },
+    {
+      "identifiers": [],
+      "level": 2,
+      "line_end": 75,
+      "line_start": 73,
+      "section_id": "disposition",
+      "text": "## Disposition\n\nCodex technical cycle review under the instruction to proceed through the prerequisites for WP-MVP-0007. This records the delivered cycle goal without granting implementation authority to any child of the following cycle.",
+      "title": "Disposition"
+    }
+  ],
+  "source": {
+    "bytes": 4033,
+    "canonical": true,
+    "language": "markdown",
+    "lines": 75,
+    "media_type": "text/markdown",
+    "path": "engineering/reviews/WC-MVP-0002-REVIEW.md",
+    "sha256": "706887ab96f8b876415261a39b75953834553fd5e5856db689ea3f3f1e1dbe75"
+  }
+}

@@ -293,7 +293,7 @@
         "entity_type": "WC",
         "id": "WC-MVP-0002",
         "kind": "WC",
-        "lifecycle_state": "ACTIVE",
+        "lifecycle_state": "CLOSED",
         "operational_metadata": {
           "github_url": "",
           "path": "engineering/work-cycles/WC-MVP-0002.md",
@@ -318,8 +318,42 @@
           }
         ],
         "schema_version": "2.0.0",
-        "updated_at": "2026-08-17T01:08:33Z",
-        "version": "1.0.3"
+        "updated_at": "2027-01-01T10:14:54Z",
+        "version": "1.0.5"
+      },
+      "WC-MVP-0003": {
+        "authority_level": "L3_BINDING",
+        "created_at": "2027-01-01T10:14:55Z",
+        "entity_type": "WC",
+        "id": "WC-MVP-0003",
+        "kind": "WC",
+        "lifecycle_state": "AUTHORIZED",
+        "operational_metadata": {
+          "github_url": "",
+          "path": "engineering/work-cycles/WC-MVP-0003.md",
+          "pi": "PI-MVP-001",
+          "title": "Semantic graph"
+        },
+        "provenance": {
+          "created_by": "EOS canonical-state adapter",
+          "generation_method": "EOS canonical-state capture",
+          "origin": "AUTOMATION",
+          "source_refs": [
+            ".eos/work-cycles.tsv",
+            "engineering/work-cycles/WC-MVP-0003.md",
+            ".eos/events.jsonl"
+          ]
+        },
+        "relationships": [
+          {
+            "target_id": "PI-MVP-001",
+            "target_type": "PI",
+            "type": "BELONGS_TO"
+          }
+        ],
+        "schema_version": "2.0.0",
+        "updated_at": "2027-01-01T10:14:56Z",
+        "version": "1.0.2"
       }
     },
     "WP": {
@@ -610,11 +644,52 @@
         "schema_version": "2.0.0",
         "updated_at": "2027-01-01T10:12:25Z",
         "version": "1.0.6"
+      },
+      "WP-MVP-0007": {
+        "authority_level": "L3_BINDING",
+        "created_at": "2027-01-01T10:15:20Z",
+        "entity_type": "WP",
+        "id": "WP-MVP-0007",
+        "kind": "WP",
+        "lifecycle_state": "AUTHORIZED",
+        "operational_metadata": {
+          "domain": "CORE",
+          "github_url": "",
+          "path": "engineering/work-packets/WP-MVP-0007.md",
+          "pi": "PI-MVP-001",
+          "title": "Semantic graph ontology",
+          "wc": "WC-MVP-0003"
+        },
+        "provenance": {
+          "created_by": "EOS canonical-state adapter",
+          "generation_method": "EOS canonical-state capture",
+          "origin": "AUTOMATION",
+          "source_refs": [
+            ".eos/work-packets.tsv",
+            "engineering/work-packets/WP-MVP-0007.md",
+            ".eos/events.jsonl"
+          ]
+        },
+        "relationships": [
+          {
+            "target_id": "PI-MVP-001",
+            "target_type": "PI",
+            "type": "BELONGS_TO"
+          },
+          {
+            "target_id": "WC-MVP-0003",
+            "target_type": "WC",
+            "type": "BELONGS_TO"
+          }
+        ],
+        "schema_version": "2.0.0",
+        "updated_at": "2027-01-01T10:15:21Z",
+        "version": "1.0.2"
       }
     }
   },
   "model": "EOS-SINGLE-CANONICAL-STATE-1",
-  "revision": 67,
+  "revision": 75,
   "schema_version": "1.0.0",
-  "updated_at": "2027-01-01T10:12:25Z"
+  "updated_at": "2027-01-01T10:15:22Z"
 }

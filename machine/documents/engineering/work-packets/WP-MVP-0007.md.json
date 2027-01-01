@@ -1,17 +1,24 @@
 {
-  "content": "<!-- mvp-work-packet-forecast:v1 -->\n# WP-MVP-0007 — Semantic graph ontology\n\n**Status:** Planned  \n**Epic:** EPIC-004  \n**Work Cycle / Sprint:** WC-MVP-0003  \n**Product Goal:** PG-001  \n**Target:** MVP Release 1\n\n## Objective\n\nDeliver **semantic graph ontology** as one independently reviewable vertical engineering outcome that advances PG-001 without expanding beyond the MVP boundary.\n\n## Context\n\nThis packet is forecast in `product/backlog/MVP-BACKLOG.md`. It becomes **Ready** only after its required governing ADRs/specifications are accepted or explicitly identified as not required, upstream packet dependencies have passing evidence, and task-level implementation scope can be bounded without guessing.\n\n## Scope\n\n### In scope\n\n- behavior necessary to satisfy the linked stories/enablers;\n- deterministic positive, negative, boundary, and failure behavior;\n- diagnostics, provenance, documentation, and tests required by the Definition of Done;\n- compatibility/security implications introduced by this packet.\n\n### Out of scope\n\n- unrelated refactoring;\n- post-MVP generalization not required by PG-001;\n- silent changes to accepted architecture/specification authority;\n- introducing hosted, remote, or agent autonomy dependencies unless explicitly authorized.\n\n## Governing artifacts\n\nBefore activation, replace unresolved entries with concrete links:\n\n- Product Goal: `product/PRODUCT-GOAL.md`\n- MVP contract: `product/MVP-RELEASE-1.md`\n- Product requirements: `product/product-requirements.md`\n- Architecture: `architecture/overview.md`\n- Required ADR(s): **TBD during refinement**\n- Required specification(s): **TBD during refinement**\n\n## Dependencies\n\nDependencies are the accepted outputs of earlier packets on the critical path plus any explicit native-tool/schema contracts discovered during refinement. A packet MUST NOT become Ready while a dependency capable of changing its public semantic contract remains unresolved.\n\n## Acceptance criteria\n\n- [ ] US-021 define MVP node types.\n- [ ] US-022 define MVP edge types.\n- [ ] US-023 define graph invariants.\n- [ ] Required negative and boundary behavior is verified.\n- [ ] Deterministic output/order/identity requirements relevant to this packet pass.\n- [ ] Diagnostics and provenance are sufficient to explain failure and derived state.\n- [ ] No new unaccepted critical/high security or correctness risk remains.\n- [ ] Canonical documentation and machine projection are synchronized.\n\n## Implementation constraints\n\n1. Core semantic truth must not depend on LLM output.\n2. Canonical repository inspection must not execute untrusted project code implicitly.\n3. Stable public identifiers/schemas require explicit compatibility treatment.\n4. Native tool results remain authoritative for native semantics.\n5. Agent execution scope cannot exceed this Work Packet or its governing authority.\n6. Generated state must be rebuildable or explicitly treated as external evidence.\n\n## Validation\n\nRefinement MUST identify exact commands/tests before authorization. Expected evidence includes focused unit tests, conformance/golden/property tests where semantics are canonical, integration tests across the affected boundary, machine-document synchronization, and end-to-end evidence when the packet changes a user-visible journey.\n\n## Risks\n\nPrimary risks are semantic ambiguity, accidental coupling to future architecture, nondeterminism, insufficient provenance, and over-broad MVP scope. Any discovered risk that changes the governing contract triggers refinement or escalation rather than being hidden in implementation.\n\n## Completion evidence\n\nPopulate with branch/commit, PR, test commands/results, semantic/architecture review, generated artifacts, and closure disposition. Merge alone is not completion.\n\n## Refinement state\n\nThis forecast packet is intentionally not Ready merely because it has been generated. Remove `<!-- mvp-work-packet-forecast:v1 -->` when the packet has been manually refined and authorized; the generator will then stop owning its contents.\n",
+  "content": "# WP-MVP-0007 — Semantic graph ontology\n\n**Status:** AUTHORIZED\n**Epic:** EPIC-004\n**Feature:** F-004-01\n**Program Increment:** PI-MVP-001\n**Work Cycle:** WC-MVP-0003\n**Product Goal:** PG-001\n\n## Objective and authority\n\nDefine the in-memory vocabulary and local validity rules for MVP-C03 under FR-003 and QR-001. Follow product/backlog/MVP-BACKLOG.md, product/MVP-RELEASE-1.md, product/product-requirements.md and architecture/overview.md. ADR-0001 and ADR-0005 place this pure model in monad-core. ADR-0003, ADR-0004, DATA-SOURCE-0001 and TECH-INGEST-0003 govern identities, ingestion, resolution and source evidence. No additional ADR or external schema is required for this local vocabulary. It does not publish stable identifiers or a wire format.\n\n## Dependencies and scope\n\nUse the accepted outputs of WP-MVP-0003 through WP-MVP-0006. Require the semantic graph cycle and a distinct execution contract before implementation. Limit changes to crates/monad-core/src/ontology.rs, its module export in crates/monad-core/src/lib.rs, crates/monad-core/tests/ontology.rs and synchronized machine companions.\n\n## Acceptance criteria\n\n- [ ] US-021 distinguish source, parsed document and namespaced identifier nodes using existing stable identity types.\n- [ ] US-022 distinguish source-to-document definition, document-to-identifier declaration and document references. Preserve the original rule and resolution, including targets without a parsed document.\n- [ ] US-023 enforce local endpoint roles, identity consistency, nonempty keys, valid source ranges, same-document anchors and genuine ambiguity. Never turn uncertain outcomes into resolved edges.\n- [ ] Verify invalid and boundary inputs with typed, source-located failures. Preserve raw reference, range, source and rule for inspection.\n- [ ] Equivalent inputs yield equal ordered facts under permutations. Exercise real parser and resolver output and verify no new high-risk behavior.\n- [ ] Document invariants and synchronize deterministic machine projections.\n\n## Exclusions and compatibility\n\nNo graph assembly, global duplicate policy, graph-wide integrity traversal, new provenance subsystem, KIR serialization, persistence, CLI, inference, network, native execution or dependencies. WP-MVP-0008 and WP-MVP-0009 remain separate. Reuse existing identity values without changing their encoding.\n\n## Validation\n\nRun cargo test --locked -p monad-core --test ontology, cargo test --workspace --locked, cargo fmt --all -- --check and cargo clippy --locked -p monad-core --all-targets -- -D warnings -A clippy::large_enum_variant. Check python3 tools/eos/trace_integrity.py, python3 scripts/sync-machine-docs.py --check and scripts/eos verify --strict after integration. Record completion evidence in the execution result and packet review.\n",
   "document_id": "doc:engineering%2Fwork-packets%2FWP-MVP-0007.md",
   "generation": {
     "deterministic": true,
     "tool": "sync-machine-docs",
     "version": "1.0.0"
   },
-  "identifiers": [],
+  "identifiers": [
+    "ADR-0001",
+    "ADR-0003",
+    "ADR-0004",
+    "ADR-0005",
+    "FR-003",
+    "QR-001"
+  ],
   "links": [],
   "metadata": {
     "document_type": "engineering-control",
     "normative": true,
-    "summary": "Status: Planned Epic: EPIC-004 Work Cycle / Sprint: WC-MVP-0003 Product Goal: PG-001 Target: MVP Release 1",
+    "summary": "Status: AUTHORIZED Epic: EPIC-004 Feature: F-004-01 Program Increment: PI-MVP-001 Work Cycle: WC-MVP-0003 Product Goal: PG-001",
     "title": "WP-MVP-0007 — Semantic graph ontology"
   },
   "relations": [],
@@ -20,147 +27,73 @@
   "sections": [
     {
       "identifiers": [],
-      "level": 0,
-      "line_end": 1,
-      "line_start": 1,
-      "section_id": "preamble",
-      "text": "<!-- mvp-work-packet-forecast:v1 -->",
-      "title": "Preamble"
-    },
-    {
-      "identifiers": [],
       "level": 1,
       "line_end": 9,
-      "line_start": 2,
+      "line_start": 1,
       "section_id": "wp-mvp-0007-semantic-graph-ontology",
-      "text": "# WP-MVP-0007 — Semantic graph ontology\n\n**Status:** Planned  \n**Epic:** EPIC-004  \n**Work Cycle / Sprint:** WC-MVP-0003  \n**Product Goal:** PG-001  \n**Target:** MVP Release 1",
+      "text": "# WP-MVP-0007 — Semantic graph ontology\n\n**Status:** AUTHORIZED\n**Epic:** EPIC-004\n**Feature:** F-004-01\n**Program Increment:** PI-MVP-001\n**Work Cycle:** WC-MVP-0003\n**Product Goal:** PG-001",
       "title": "WP-MVP-0007 — Semantic graph ontology"
     },
     {
-      "identifiers": [],
+      "identifiers": [
+        "ADR-0001",
+        "ADR-0003",
+        "ADR-0004",
+        "ADR-0005",
+        "FR-003",
+        "QR-001"
+      ],
       "level": 2,
       "line_end": 13,
       "line_start": 10,
-      "section_id": "objective",
-      "text": "## Objective\n\nDeliver **semantic graph ontology** as one independently reviewable vertical engineering outcome that advances PG-001 without expanding beyond the MVP boundary.",
-      "title": "Objective"
+      "section_id": "objective-and-authority",
+      "text": "## Objective and authority\n\nDefine the in-memory vocabulary and local validity rules for MVP-C03 under FR-003 and QR-001. Follow product/backlog/MVP-BACKLOG.md, product/MVP-RELEASE-1.md, product/product-requirements.md and architecture/overview.md. ADR-0001 and ADR-0005 place this pure model in monad-core. ADR-0003, ADR-0004, DATA-SOURCE-0001 and TECH-INGEST-0003 govern identities, ingestion, resolution and source evidence. No additional ADR or external schema is required for this local vocabulary. It does not publish stable identifiers or a wire format.",
+      "title": "Objective and authority"
     },
     {
       "identifiers": [],
       "level": 2,
       "line_end": 17,
       "line_start": 14,
-      "section_id": "context",
-      "text": "## Context\n\nThis packet is forecast in `product/backlog/MVP-BACKLOG.md`. It becomes **Ready** only after its required governing ADRs/specifications are accepted or explicitly identified as not required, upstream packet dependencies have passing evidence, and task-level implementation scope can be bounded without guessing.",
-      "title": "Context"
+      "section_id": "dependencies-and-scope",
+      "text": "## Dependencies and scope\n\nUse the accepted outputs of WP-MVP-0003 through WP-MVP-0006. Require the semantic graph cycle and a distinct execution contract before implementation. Limit changes to crates/monad-core/src/ontology.rs, its module export in crates/monad-core/src/lib.rs, crates/monad-core/tests/ontology.rs and synchronized machine companions.",
+      "title": "Dependencies and scope"
     },
     {
       "identifiers": [],
       "level": 2,
-      "line_end": 19,
-      "line_start": 18,
-      "section_id": "scope",
-      "text": "## Scope",
-      "title": "Scope"
-    },
-    {
-      "identifiers": [],
-      "level": 3,
       "line_end": 26,
-      "line_start": 20,
-      "section_id": "in-scope",
-      "text": "### In scope\n\n- behavior necessary to satisfy the linked stories/enablers;\n- deterministic positive, negative, boundary, and failure behavior;\n- diagnostics, provenance, documentation, and tests required by the Definition of Done;\n- compatibility/security implications introduced by this packet.",
-      "title": "In scope"
-    },
-    {
-      "identifiers": [],
-      "level": 3,
-      "line_end": 33,
-      "line_start": 27,
-      "section_id": "out-of-scope",
-      "text": "### Out of scope\n\n- unrelated refactoring;\n- post-MVP generalization not required by PG-001;\n- silent changes to accepted architecture/specification authority;\n- introducing hosted, remote, or agent autonomy dependencies unless explicitly authorized.",
-      "title": "Out of scope"
-    },
-    {
-      "identifiers": [],
-      "level": 2,
-      "line_end": 44,
-      "line_start": 34,
-      "section_id": "governing-artifacts",
-      "text": "## Governing artifacts\n\nBefore activation, replace unresolved entries with concrete links:\n\n- Product Goal: `product/PRODUCT-GOAL.md`\n- MVP contract: `product/MVP-RELEASE-1.md`\n- Product requirements: `product/product-requirements.md`\n- Architecture: `architecture/overview.md`\n- Required ADR(s): **TBD during refinement**\n- Required specification(s): **TBD during refinement**",
-      "title": "Governing artifacts"
-    },
-    {
-      "identifiers": [],
-      "level": 2,
-      "line_end": 48,
-      "line_start": 45,
-      "section_id": "dependencies",
-      "text": "## Dependencies\n\nDependencies are the accepted outputs of earlier packets on the critical path plus any explicit native-tool/schema contracts discovered during refinement. A packet MUST NOT become Ready while a dependency capable of changing its public semantic contract remains unresolved.",
-      "title": "Dependencies"
-    },
-    {
-      "identifiers": [],
-      "level": 2,
-      "line_end": 59,
-      "line_start": 49,
+      "line_start": 18,
       "section_id": "acceptance-criteria",
-      "text": "## Acceptance criteria\n\n- [ ] US-021 define MVP node types.\n- [ ] US-022 define MVP edge types.\n- [ ] US-023 define graph invariants.\n- [ ] Required negative and boundary behavior is verified.\n- [ ] Deterministic output/order/identity requirements relevant to this packet pass.\n- [ ] Diagnostics and provenance are sufficient to explain failure and derived state.\n- [ ] No new unaccepted critical/high security or correctness risk remains.\n- [ ] Canonical documentation and machine projection are synchronized.",
+      "text": "## Acceptance criteria\n\n- [ ] US-021 distinguish source, parsed document and namespaced identifier nodes using existing stable identity types.\n- [ ] US-022 distinguish source-to-document definition, document-to-identifier declaration and document references. Preserve the original rule and resolution, including targets without a parsed document.\n- [ ] US-023 enforce local endpoint roles, identity consistency, nonempty keys, valid source ranges, same-document anchors and genuine ambiguity. Never turn uncertain outcomes into resolved edges.\n- [ ] Verify invalid and boundary inputs with typed, source-located failures. Preserve raw reference, range, source and rule for inspection.\n- [ ] Equivalent inputs yield equal ordered facts under permutations. Exercise real parser and resolver output and verify no new high-risk behavior.\n- [ ] Document invariants and synchronize deterministic machine projections.",
       "title": "Acceptance criteria"
     },
     {
       "identifiers": [],
       "level": 2,
-      "line_end": 68,
-      "line_start": 60,
-      "section_id": "implementation-constraints",
-      "text": "## Implementation constraints\n\n1. Core semantic truth must not depend on LLM output.\n2. Canonical repository inspection must not execute untrusted project code implicitly.\n3. Stable public identifiers/schemas require explicit compatibility treatment.\n4. Native tool results remain authoritative for native semantics.\n5. Agent execution scope cannot exceed this Work Packet or its governing authority.\n6. Generated state must be rebuildable or explicitly treated as external evidence.",
-      "title": "Implementation constraints"
+      "line_end": 30,
+      "line_start": 27,
+      "section_id": "exclusions-and-compatibility",
+      "text": "## Exclusions and compatibility\n\nNo graph assembly, global duplicate policy, graph-wide integrity traversal, new provenance subsystem, KIR serialization, persistence, CLI, inference, network, native execution or dependencies. WP-MVP-0008 and WP-MVP-0009 remain separate. Reuse existing identity values without changing their encoding.",
+      "title": "Exclusions and compatibility"
     },
     {
       "identifiers": [],
       "level": 2,
-      "line_end": 72,
-      "line_start": 69,
+      "line_end": 33,
+      "line_start": 31,
       "section_id": "validation",
-      "text": "## Validation\n\nRefinement MUST identify exact commands/tests before authorization. Expected evidence includes focused unit tests, conformance/golden/property tests where semantics are canonical, integration tests across the affected boundary, machine-document synchronization, and end-to-end evidence when the packet changes a user-visible journey.",
+      "text": "## Validation\n\nRun cargo test --locked -p monad-core --test ontology, cargo test --workspace --locked, cargo fmt --all -- --check and cargo clippy --locked -p monad-core --all-targets -- -D warnings -A clippy::large_enum_variant. Check python3 tools/eos/trace_integrity.py, python3 scripts/sync-machine-docs.py --check and scripts/eos verify --strict after integration. Record completion evidence in the execution result and packet review.",
       "title": "Validation"
-    },
-    {
-      "identifiers": [],
-      "level": 2,
-      "line_end": 76,
-      "line_start": 73,
-      "section_id": "risks",
-      "text": "## Risks\n\nPrimary risks are semantic ambiguity, accidental coupling to future architecture, nondeterminism, insufficient provenance, and over-broad MVP scope. Any discovered risk that changes the governing contract triggers refinement or escalation rather than being hidden in implementation.",
-      "title": "Risks"
-    },
-    {
-      "identifiers": [],
-      "level": 2,
-      "line_end": 80,
-      "line_start": 77,
-      "section_id": "completion-evidence",
-      "text": "## Completion evidence\n\nPopulate with branch/commit, PR, test commands/results, semantic/architecture review, generated artifacts, and closure disposition. Merge alone is not completion.",
-      "title": "Completion evidence"
-    },
-    {
-      "identifiers": [],
-      "level": 2,
-      "line_end": 83,
-      "line_start": 81,
-      "section_id": "refinement-state",
-      "text": "## Refinement state\n\nThis forecast packet is intentionally not Ready merely because it has been generated. Remove `<!-- mvp-work-packet-forecast:v1 -->` when the packet has been manually refined and authorized; the generator will then stop owning its contents.",
-      "title": "Refinement state"
     }
   ],
   "source": {
-    "bytes": 4037,
+    "bytes": 2800,
     "canonical": true,
     "language": "markdown",
-    "lines": 83,
+    "lines": 33,
     "media_type": "text/markdown",
     "path": "engineering/work-packets/WP-MVP-0007.md",
-    "sha256": "bbf4a60fe7cec03682bad8b49aa6225d2625341544046365a77ce3377addcf4b"
+    "sha256": "16b35c93b81808eb040acbb791e196bf25822668e47695e2f2f360183183f5e3"
   }
 }
