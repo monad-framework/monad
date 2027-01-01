@@ -1,6 +1,6 @@
 # WP-MVP-0006 — Local reference resolution
 
-**Status:** AUTHORIZED
+**Status:** IN_PROGRESS
 
 **Epic:** EPIC-003  
 **Feature:** F-003-04  
