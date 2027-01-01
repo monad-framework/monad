@@ -1,0 +1,73 @@
+{
+  "command": "builtin:execution-acceptance",
+  "covers": [],
+  "created": "2027-01-01T13:13:42Z",
+  "details": {
+    "criteria": [
+      {
+        "criterion": "US-018",
+        "evidence": "Snapshot test resolves exact governed ID, relative links, anchors, configuration and discovered YAML. Namespace mismatch remains unresolved.",
+        "status": "passed"
+      },
+      {
+        "criterion": "US-019",
+        "evidence": "Missing IDs, duplicate IDs, duplicate basenames, case collisions, exclusions and external destinations have explicit outcomes.",
+        "status": "passed"
+      },
+      {
+        "criterion": "US-020",
+        "evidence": "Typed rules, spans, source and document identities, normalized keys and raw references asserted.",
+        "status": "passed"
+      },
+      {
+        "criterion": "Root confinement",
+        "evidence": "Lexical parent traversal outside root and absolute paths rejected. Backslashes are invalid.",
+        "status": "passed"
+      },
+      {
+        "criterion": "No external fetch",
+        "evidence": "Pure in-memory lookup. Network, mail and protocol-relative references remain external after removal of the fixture.",
+        "status": "passed"
+      },
+      {
+        "criterion": "Deterministic ordering",
+        "evidence": "128 reproducible permutations of discovery, documents and extracted references serialized identically.",
+        "status": "passed"
+      }
+    ],
+    "failed": []
+  },
+  "environment": {
+    "bash": "GNU bash, version 5.2.37(1)-release (x86_64-pc-linux-gnu)",
+    "bun": "",
+    "cargo": "cargo 1.95.0 (f2d3ce0bd 2026-03-21)",
+    "git": "git version 2.56.1",
+    "go": "Go: Unknown option: version",
+    "hostname": "12e27e5c41e9",
+    "lockfiles": {
+      "Cargo.lock": "e09bc02c0f75aa61e64518f5528f325e7ba8cd11c1933b5e33f71a4e0e9c7496",
+      "apps/workbench/bun.lock": "68c6e57e6b603a5dbabd7610808e522206ea715018a70176f24727b7d2382405"
+    },
+    "machine": "x86_64",
+    "node": "v24.22.3",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "rustc": "rustc 1.95.0 (59807616e 2026-04-14)"
+  },
+  "environment_hash": "6b2b77ae2f9214f829f26c208020756f4f91d4cc431035d75e53f65f74476ebe",
+  "execution": "EXEC-0011",
+  "exit_code": 0,
+  "id": "EVID-0582",
+  "kind": "acceptance",
+  "output": "[\n  {\n    \"criterion\": \"US-018\",\n    \"evidence\": \"Snapshot test resolves exact governed ID, relative links, anchors, configuration and discovered YAML. Namespace mismatch remains unresolved.\",\n    \"status\": \"passed\"\n  },\n  {\n    \"criterion\": \"US-019\",\n    \"evidence\": \"Missing IDs, duplicate IDs, duplicate basenames, case collisions, exclusions and external destinations have explicit outcomes.\",\n    \"status\": \"passed\"\n  },\n  {\n    \"criterion\": \"US-020\",\n    \"evidence\": \"Typed rules, spans, source and document identities, normalized keys and raw references asserted.\",\n    \"status\": \"passed\"\n  },\n  {\n    \"criterion\": \"Root confinement\",\n    \"evidence\": \"Lexical parent traversal outside root and absolute paths rejected. Backslashes are invalid.\",\n    \"status\": \"passed\"\n  },\n  {\n    \"criterion\": \"No external fetch\",\n    \"evidence\": \"Pure in-memory lookup. Network, mail and protocol-relative references remain external after removal of the fixture.\",\n    \"status\": \"passed\"\n  },\n  {\n    \"criterion\": \"Deterministic ordering\",\n    \"evidence\": \"128 reproducible permutations of discovery, documents and extracted references serialized identically.\",\n    \"status\": \"passed\"\n  }\n]",
+  "output_hash": "4fea0511480a981ca0ccecf8f595413da4ed4d0306dba1f6ecd255062434f03f",
+  "producer": {
+    "actor": "agent",
+    "commit": "d7e49337425af6ee51c82ad538d7bfdfe43b8853"
+  },
+  "profile": "wp",
+  "result": "PASSED",
+  "source_hash": "scope-v2:1ab0580103b66f4710dba5286ec475edfdc4800e44124c82ec5018cf87b8c340",
+  "target": "WP-MVP-0006",
+  "validator": "execution-acceptance"
+}
