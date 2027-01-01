@@ -1,0 +1,40 @@
+{
+  "content": "{\n  \"actual_changed_files\": [\n    \"crates/monad-core/src/lib.rs\",\n    \"crates/monad-core/src/ontology.rs\",\n    \"crates/monad-core/tests/ontology.rs\",\n    \"machine/corpus.jsonl\",\n    \"machine/documents/crates/monad-core/src/lib.rs.json\",\n    \"machine/documents/crates/monad-core/src/ontology.rs.json\",\n    \"machine/documents/crates/monad-core/tests/ontology.rs.json\",\n    \"machine/graph.json\",\n    \"machine/manifest.json\"\n  ],\n  \"checked\": \"2027-01-01T13:12:27Z\",\n  \"checks\": {\n    \"contract_valid\": true,\n    \"declared_diff_matches_actual\": true,\n    \"result_ingested\": true,\n    \"scope_passed\": true\n  },\n  \"contract\": {\n    \"canonical_governing_hash\": \"6340736216261ad328a83b6143b546c976987c2eef50a75533c2bf3792045964\",\n    \"checks\": [\n      {\n        \"check\": \"contract_hash\",\n        \"detail\": \"expected=3c966f216f2c50e12790d149213adcc67fd19a48d61fa002341db9bce20ecbd0 calculated=3c966f216f2c50e12790d149213adcc67fd19a48d61fa002341db9bce20ecbd0\",\n        \"passed\": true\n      },\n      {\n        \"check\": \"worktree_governing_inputs_unchanged\",\n        \"detail\": \"expected=6340736216261ad328a83b6143b546c976987c2eef50a75533c2bf3792045964 worktree=6340736216261ad328a83b6143b546c976987c2eef50a75533c2bf3792045964\",\n        \"passed\": true\n      },\n      {\n        \"check\": \"canonical_governing_inputs_unchanged\",\n        \"detail\": \"expected=6340736216261ad328a83b6143b546c976987c2eef50a75533c2bf3792045964 canonical=6340736216261ad328a83b6143b546c976987c2eef50a75533c2bf3792045964\",\n        \"passed\": true\n      },\n      {\n        \"check\": \"baseline_is_ancestor\",\n        \"detail\": \"baseline=1026eae76d5048486e4f99327ee09c5f309da51b head=d0f976866672d77dd8e732fdc73889243c8fcf35\",\n        \"passed\": true\n      },\n      {\n        \"check\": \"expected_branch\",\n        \"detail\": \"expected=wp/mvp-0007 actual=wp/mvp-0007\",\n        \"passed\": true\n      }\n    ],\n    \"execution_id\": \"EXEC-0012\",\n    \"passed\": true,\n    \"target\": \"WP-MVP-0007\",\n    \"worktree_governing_hash\": \"6340736216261ad328a83b6143b546c976987c2eef50a75533c2bf3792045964\"\n  },\n  \"declared_changed_files\": [\n    \"crates/monad-core/src/lib.rs\",\n    \"crates/monad-core/src/ontology.rs\",\n    \"crates/monad-core/tests/ontology.rs\",\n    \"machine/corpus.jsonl\",\n    \"machine/documents/crates/monad-core/src/lib.rs.json\",\n    \"machine/documents/crates/monad-core/src/ontology.rs.json\",\n    \"machine/documents/crates/monad-core/tests/ontology.rs.json\",\n    \"machine/graph.json\",\n    \"machine/manifest.json\"\n  ],\n  \"environment_drift\": {\n    \"head_changed\": true,\n    \"lockfiles_changed\": false,\n    \"tool_changes\": {}\n  },\n  \"execution_id\": \"EXEC-0012\",\n  \"passed\": true,\n  \"scope\": {\n    \"directives\": {\n      \"allowed\": [\n        \"*\",\n        \"**/*\"\n      ],\n      \"allowed_governed\": [],\n      \"forbidden\": []\n    },\n    \"passed\": true,\n    \"violations\": []\n  },\n  \"target\": \"WP-MVP-0007\"\n}\n",
+  "document_id": "doc:.eos%2Fevidence%2FEXEC-0012-execution-check.json",
+  "generation": {
+    "deterministic": true,
+    "tool": "sync-machine-docs",
+    "version": "1.0.0"
+  },
+  "identifiers": [],
+  "links": [],
+  "metadata": {
+    "document_type": "project-source",
+    "normative": false,
+    "summary": "Canonical json source for .eos/evidence/EXEC-0012-execution-check.json.",
+    "title": "Exec 0012 Execution Check"
+  },
+  "relations": [],
+  "schema": "machine/schemas/document.schema.json",
+  "schema_version": "1.0.0",
+  "sections": [
+    {
+      "identifiers": [],
+      "level": 1,
+      "line_end": 85,
+      "line_start": 1,
+      "section_id": "content",
+      "text": "{\n  \"actual_changed_files\": [\n    \"crates/monad-core/src/lib.rs\",\n    \"crates/monad-core/src/ontology.rs\",\n    \"crates/monad-core/tests/ontology.rs\",\n    \"machine/corpus.jsonl\",\n    \"machine/documents/crates/monad-core/src/lib.rs.json\",\n    \"machine/documents/crates/monad-core/src/ontology.rs.json\",\n    \"machine/documents/crates/monad-core/tests/ontology.rs.json\",\n    \"machine/graph.json\",\n    \"machine/manifest.json\"\n  ],\n  \"checked\": \"2027-01-01T13:12:27Z\",\n  \"checks\": {\n    \"contract_valid\": true,\n    \"declared_diff_matches_actual\": true,\n    \"result_ingested\": true,\n    \"scope_passed\": true\n  },\n  \"contract\": {\n    \"canonical_governing_hash\": \"6340736216261ad328a83b6143b546c976987c2eef50a75533c2bf3792045964\",\n    \"checks\": [\n      {\n        \"check\": \"contract_hash\",\n        \"detail\": \"expected=3c966f216f2c50e12790d149213adcc67fd19a48d61fa002341db9bce20ecbd0 calculated=3c966f216f2c50e12790d149213adcc67fd19a48d61fa002341db9bce20ecbd0\",\n        \"passed\": true\n      },\n      {\n        \"check\": \"worktree_governing_inputs_unchanged\",\n        \"detail\": \"expected=6340736216261ad328a83b6143b546c976987c2eef50a75533c2bf3792045964 worktree=6340736216261ad328a83b6143b546c976987c2eef50a75533c2bf3792045964\",\n        \"passed\": true\n      },\n      {\n        \"check\": \"canonical_governing_inputs_unchanged\",\n        \"detail\": \"expected=6340736216261ad328a83b6143b546c976987c2eef50a75533c2bf3792045964 canonical=6340736216261ad328a83b6143b546c976987c2eef50a75533c2bf3792045964\",\n        \"passed\": true\n      },\n      {\n        \"check\": \"baseline_is_ancestor\",\n        \"detail\": \"baseline=1026eae76d5048486e4f99327ee09c5f309da51b head=d0f976866672d77dd8e732fdc73889243c8fcf35\",\n        \"passed\": true\n      },\n      {\n        \"check\": \"expected_branch\",\n        \"detail\": \"expected=wp/mvp-0007 actual=wp/mvp-0007\",\n        \"passed\": true\n      }\n    ],\n    \"execution_id\": \"EXEC-0012\",\n    \"passed\": true,\n    \"target\": \"WP-MVP-0007\",\n    \"worktree_governing_hash\": \"6340736216261ad328a83b6143b546c976987c2eef50a75533c2bf3792045964\"\n  },\n  \"declared_changed_files\": [\n    \"crates/monad-core/src/lib.rs\",\n    \"crates/monad-core/src/ontology.rs\",\n    \"crates/monad-core/tests/ontology.rs\",\n    \"machine/corpus.jsonl\",\n    \"machine/documents/crates/monad-core/src/lib.rs.json\",\n    \"machine/documents/crates/monad-core/src/ontology.rs.json\",\n    \"machine/documents/crates/monad-core/tests/ontology.rs.json\",\n    \"machine/graph.json\",\n    \"machine/manifest.json\"\n  ],\n  \"environment_drift\": {\n    \"head_changed\": true,\n    \"lockfiles_changed\": false,\n    \"tool_changes\": {}\n  },\n  \"execution_id\": \"EXEC-0012\",\n  \"passed\": true,\n  \"scope\": {\n    \"directives\": {\n      \"allowed\": [\n        \"*\",\n        \"**/*\"\n      ],\n      \"allowed_governed\": [],\n      \"forbidden\": []\n    },\n    \"passed\": true,\n    \"violations\": []\n  },\n  \"target\": \"WP-MVP-0007\"\n}",
+      "title": "Exec 0012 Execution Check"
+    }
+  ],
+  "source": {
+    "bytes": 2849,
+    "canonical": true,
+    "language": "json",
+    "lines": 85,
+    "media_type": "application/json",
+    "path": ".eos/evidence/EXEC-0012-execution-check.json",
+    "sha256": "b33ef1b85cd2bc12c25fdc4b53ffd5c891544d6062666f134200495426baa662"
+  }
+}
