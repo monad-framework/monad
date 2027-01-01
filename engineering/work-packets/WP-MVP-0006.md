@@ -1,6 +1,6 @@
 # WP-MVP-0006 — Local reference resolution
 
-**Status:** IN_REVIEW
+**Status:** CLOSED
 
 **Epic:** EPIC-003  
 **Feature:** F-003-04  
@@ -26,12 +26,12 @@ WP-MVP-0004 and WP-MVP-0005 provide parsed reference candidates; WP-MVP-0003 pro
 
 ## Acceptance criteria
 
-- [ ] US-018 local governed-ID and canonical file references resolve against the complete source index.
-- [ ] US-019 unresolved, ambiguous, external, and noncanonical references remain explicit; no traversal-order winner is invented.
-- [ ] US-020 resolved references emit typed relation candidates carrying rule and source provenance.
-- [ ] `..`/root-escape references are rejected/diagnosed.
-- [ ] external URLs are never fetched during resolution.
-- [ ] ordering is deterministic under randomized parse/input ordering.
+- [x] US-018 local governed-ID and canonical file references resolve against the complete source index.
+- [x] US-019 unresolved, ambiguous, external, and noncanonical references remain explicit; no traversal-order winner is invented.
+- [x] US-020 resolved references emit typed relation candidates carrying rule and source provenance.
+- [x] `..`/root-escape references are rejected/diagnosed.
+- [x] external URLs are never fetched during resolution.
+- [x] ordering is deterministic under randomized parse/input ordering.
 
 ## Out of scope
 
