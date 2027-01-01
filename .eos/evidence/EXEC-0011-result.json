@@ -1,0 +1,134 @@
+{
+  "agent_result": {
+    "acceptance_criteria": [
+      {
+        "criterion": "US-018",
+        "evidence": "Snapshot test resolves exact governed ID, relative links, anchors, configuration and discovered YAML. Namespace mismatch remains unresolved.",
+        "status": "passed"
+      },
+      {
+        "criterion": "US-019",
+        "evidence": "Missing IDs, duplicate IDs, duplicate basenames, case collisions, exclusions and external destinations have explicit outcomes.",
+        "status": "passed"
+      },
+      {
+        "criterion": "US-020",
+        "evidence": "Typed rules, spans, source and document identities, normalized keys and raw references asserted.",
+        "status": "passed"
+      },
+      {
+        "criterion": "Root confinement",
+        "evidence": "Lexical parent traversal outside root and absolute paths rejected. Backslashes are invalid.",
+        "status": "passed"
+      },
+      {
+        "criterion": "No external fetch",
+        "evidence": "Pure in-memory lookup. Network, mail and protocol-relative references remain external after removal of the fixture.",
+        "status": "passed"
+      },
+      {
+        "criterion": "Deterministic ordering",
+        "evidence": "128 reproducible permutations of discovery, documents and extracted references serialized identically.",
+        "status": "passed"
+      }
+    ],
+    "changed_files": [
+      "crates/monad-core/src/discovery.rs",
+      "crates/monad-core/src/lib.rs",
+      "crates/monad-core/src/resolution.rs",
+      "crates/monad-core/tests/resolution.rs",
+      "machine/corpus.jsonl",
+      "machine/documents/crates/monad-core/src/discovery.rs.json",
+      "machine/documents/crates/monad-core/src/lib.rs.json",
+      "machine/documents/crates/monad-core/src/resolution.rs.json",
+      "machine/documents/crates/monad-core/tests/resolution.rs.json",
+      "machine/graph.json",
+      "machine/manifest.json"
+    ],
+    "execution_id": "EXEC-0011",
+    "proposed_commit_message": "feat(core): resolve local references against the complete workspace index",
+    "risks": [
+      "Callers must supply one consistent snapshot. Fragments retain document provenance without heading validation.",
+      "Integration requires predecessor evidence refresh outside product scope."
+    ],
+    "status": "completed",
+    "summary": "Resolve extracted Markdown candidates against the complete discovered and parsed workspace snapshot in monad-core at a52320b71af598f441f196e5e3206b2a72c9e9a7.",
+    "target": "WP-MVP-0006",
+    "unresolved_issues": [],
+    "validation": [
+      {
+        "command": "cargo fmt --all -- --check",
+        "exit_code": 0,
+        "summary": "Formatting passed"
+      },
+      {
+        "command": "cargo test --workspace --locked",
+        "exit_code": 0,
+        "summary": "167 tests passed, including three resolver integration tests"
+      },
+      {
+        "command": "cargo clippy --locked -p monad-core --all-targets -- -D warnings -A clippy::large_enum_variant",
+        "exit_code": 0,
+        "summary": "Passed with existing lint allowance"
+      },
+      {
+        "command": "cargo run --locked -q -p monad-cli -- bootstrap",
+        "exit_code": 0,
+        "summary": "Bootstrap JSON parsed"
+      },
+      {
+        "command": "python3 tools/eos/trace_integrity.py && python3 scripts/sync-machine-docs.py --check",
+        "exit_code": 0,
+        "summary": "1258 edges and 2397 sources on product baseline"
+      },
+      {
+        "command": "scripts/eos verify --strict",
+        "exit_code": 0,
+        "summary": "Isolated review checkout after wp profile refresh for WP-MVP-0001 through WP-MVP-0005 passed with 525 records and zero current stale. Original product-only checkout flagged 15 stale predecessor bindings. Integration must refresh them separately."
+      }
+    ]
+  },
+  "eos_observation": {
+    "actual_changed_files": [
+      "crates/monad-core/src/discovery.rs",
+      "crates/monad-core/src/lib.rs",
+      "crates/monad-core/src/resolution.rs",
+      "crates/monad-core/tests/resolution.rs",
+      "machine/corpus.jsonl",
+      "machine/documents/crates/monad-core/src/discovery.rs.json",
+      "machine/documents/crates/monad-core/src/lib.rs.json",
+      "machine/documents/crates/monad-core/src/resolution.rs.json",
+      "machine/documents/crates/monad-core/tests/resolution.rs.json",
+      "machine/graph.json",
+      "machine/manifest.json"
+    ],
+    "declared_but_not_actual": [],
+    "declared_changed_files": [
+      "crates/monad-core/src/discovery.rs",
+      "crates/monad-core/src/lib.rs",
+      "crates/monad-core/src/resolution.rs",
+      "crates/monad-core/tests/resolution.rs",
+      "machine/corpus.jsonl",
+      "machine/documents/crates/monad-core/src/discovery.rs.json",
+      "machine/documents/crates/monad-core/src/lib.rs.json",
+      "machine/documents/crates/monad-core/src/resolution.rs.json",
+      "machine/documents/crates/monad-core/tests/resolution.rs.json",
+      "machine/graph.json",
+      "machine/manifest.json"
+    ],
+    "scope": {
+      "directives": {
+        "allowed": [
+          "*",
+          "**/*"
+        ],
+        "allowed_governed": [],
+        "forbidden": []
+      },
+      "passed": true,
+      "violations": []
+    },
+    "undeclared_actual": []
+  },
+  "ingested": "2027-01-01T09:59:38Z"
+}
